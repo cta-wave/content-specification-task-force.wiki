@@ -5,7 +5,7 @@
 1. Use the media profile and presentation profile templates respectively to propose a new profile.
 2. Review the existing proposed profiles before proposing a new one.
 3. If you would like to add your support to an already proposed profile, feel free to edit that section of this document.
-4. the next two sections list the templates. Please do not change them.
+4. The next two sections list the templates. Please do not change them.
 
 
 ***
