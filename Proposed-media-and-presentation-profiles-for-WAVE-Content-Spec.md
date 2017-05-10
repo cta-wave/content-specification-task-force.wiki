@@ -60,9 +60,9 @@ Note 2: Media Profiles included in this specification for which no test and conf
 
    1.2. In the case of N, 
 
-       1.2.1 Do you have a preliminary draft that can temporarily be included in a WAVE content specification Annex? (Y/N):
+       Do you have a preliminary draft that can temporarily be included in a WAVE content specification Annex? (Y/N):
 
-       1.2.2 When do you expect the complete media profile specification (including ISOMBFF encapsulation) to be published by the designated organization? DATE
+       When do you expect the complete media profile specification (including ISOMBFF encapsulation) to be published by the designated organization? DATE
 
 2. Have you tested the media profiles with W3C MSE? (Y/N):
 
