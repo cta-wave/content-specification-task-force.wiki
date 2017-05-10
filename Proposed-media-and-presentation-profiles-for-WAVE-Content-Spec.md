@@ -70,3 +70,35 @@ Note 2: Media Profiles included in this specification for which no test and conf
 
 3. Any reported incompatibilities with W3C MSE? (Y/N):
 
+
+***
+# Presentation Profile: NAME
+# Name/company of designated proponent
+NAME(EMAIL)/COMPANY
+
+Note: The Designated proponent is responsible for providing all deliverables necessary to meet the WAVE Media Profile requirements.
+
+# List of Approved/Provisional media profiles
+1. NAME -(Approved/Provisional)
+
+2. NAME -(Approved/Provisional)
+
+3. NAME -(Approved/Provisional)
+
+# Presentation Profile Market Relevance
+1. Digital Media Service Providers(at least 3): NAMES
+
+2. Digital Media Playback Devices from different providers in the market (at least 5): NAMES
+
+# WAVE Member Support
+
+ 1. Device manufacturers which are WAVE members (at least 2): NAMES
+
+ 2. Content providers which are WAVE members (at least 2):NAMES
+
+ 3. Other Wave members (at least total of 6 including the above members): NAMES
+
+Note: A WAVE member company self-declares at the time of voting whether they wish to be considered a device manufacturer, a content provider or other. 
+
+***
+
