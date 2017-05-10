@@ -62,9 +62,9 @@ Note 2: Media Profiles included in this specification for which no test and conf
 
    1.2. In the case of N, 
 
-       Do you have a preliminary draft to be included in a WAVE specification? (Y/N):
+       Do you have a preliminary draft to be included in a WAVE spec? (Y/N):
 
-       When do you expect the complete media profile specification by the designated organization? DATE
+       When will the complete media profile specification be published by external org? DATE
 
 2. Have you tested the media profiles with W3C MSE? (Y/N):
 
