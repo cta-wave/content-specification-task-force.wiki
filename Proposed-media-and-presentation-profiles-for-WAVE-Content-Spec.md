@@ -1,3 +1,5 @@
+
+***
 # Instructions
 
 1. Use the media profile and presentation profile templates respectively to propose a new profile.
@@ -60,9 +62,9 @@ Note 2: Media Profiles included in this specification for which no test and conf
 
    1.2. In the case of N, 
 
-       Do you have a preliminary draft that can temporarily be included in a WAVE content specification Annex? (Y/N):
+       Do you have a preliminary draft to be included in a WAVE specification? (Y/N):
 
-       When do you expect the complete media profile specification (including ISOMBFF encapsulation) to be published by the designated organization? DATE
+       When do you expect the complete media profile specification by the designated organization? DATE
 
 2. Have you tested the media profiles with W3C MSE? (Y/N):
 
