@@ -1,4 +1,3 @@
-# Media Profile: CMAF AVC HD ('cfhd')
 ## For a Provisional media profile:
 ### Name/company of designated proponent
 Iraj Sodagar (irajs@microsoft.com)/Microsoft
