@@ -103,7 +103,7 @@ Note: A WAVE member company self-declares at the time of voting whether they wis
 ***
 ***
 ***
-# Media Profile: AVC HD
+# Media Profile: CMAF AVC HD ('cfhd')
 ## For a Provisional media profile:
 ### Name/company of designated proponent
 Iraj Sodagar (irajs@microsoft.com)/Microsoft
@@ -115,7 +115,7 @@ Meet at least one of the following conditions.
 #### Codec with existing market relevance 
  1. Digital Media Service Providers (at least 3): NAMES
 
- 2. Digital Media Playback Devices available in the market (at least 5): Windows 10,
+ 2. Digital Media Playback Devices available in the market (at least 5): Windows 10 (Surface Pro 4, Surface book, Surface Studio), Xbox One, Xbox One S, iOS 10 (iPhone >=5, iPad (>=4 g), iPad Pro, iPad Mini) , Safari/OS X (>=Yosemite),  Android (>=4.0), Chromecast
 
 #### Codec with WAVE membership support
  1. Device manufacturers which are WAVE members (at least 2): Microsoft,
