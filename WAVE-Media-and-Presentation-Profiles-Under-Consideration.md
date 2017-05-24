@@ -54,7 +54,8 @@ Note 1: To become an approved WAVE Media Profile the test and conformance tools 
  
 Note 2: Media Profiles included in this specification for which no test and conformance material is provided are only published as Provisional WAVE Media Profiles and may be removed if no test and conformance material is provided before releasing a new version of this specification. 
 
-## For an Approved media profile:
+***
+# Presentation Profile: NAME## For an Approved media profile:
 ### WAVE compatibility
 1. Does the media profile specification include its ISOBMFF encapsulation? (Y/N):
 
@@ -71,8 +72,7 @@ Note 2: Media Profiles included in this specification for which no test and conf
 3. Any reported incompatibilities with W3C MSE? (Y/N):
 
 
-***
-# Presentation Profile: NAME
+
 # Name/company of designated proponent
 NAME(EMAIL)/COMPANY
 
@@ -118,7 +118,7 @@ Meet at least one of the following conditions.
  2. Digital Media Playback Devices available in the market (at least 5): Windows 10 (Surface Pro 4, Surface book, Surface Studio), Xbox One, Xbox One S, iOS 10 (iPhone >=5, iPad (>=4 g), iPad Pro, iPad Mini) , Safari/OS X (>=Yosemite),  Android (>=4.0), Chromecast
 
 #### Codec with WAVE membership support
- 1. Device manufacturers which are WAVE members (at least 2): Microsoft,
+ 1. Device manufacturers which are WAVE members (at least 2): Microsoft
 
  2. Content providers which are WAVE members (at least 2):NAMES
 
@@ -153,4 +153,20 @@ Timeline:
 Note 1: To become an approved WAVE Media Profile the test and conformance tools for content verification as well as test vectors for device verification must be available to WAVE.
  
 Note 2: Media Profiles included in this specification for which no test and conformance material is provided are only published as Provisional WAVE Media Profiles and may be removed if no test and conformance material is provided before releasing a new version of this specification. 
+
+## For an Approved media profile:
+### WAVE compatibility
+1. Does the media profile specification include its ISOBMFF encapsulation? (Y/N): Y
+
+   1.1. If the case of Y, which organization/spec? ISO?IEC 23000-19
+   1.2. In the case of N, 
+
+       Do you have a preliminary draft to be included in a WAVE spec? (Y/N):
+
+       When will the complete media profile specification be published by external org? DATE
+
+2. Have you tested the media profiles with W3C MSE? (Y/N): Y
+
+3. Any reported incompatibilities with W3C MSE? (Y/N): N
+
 
