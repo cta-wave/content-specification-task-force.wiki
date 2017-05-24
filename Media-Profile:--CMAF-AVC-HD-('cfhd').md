@@ -9,7 +9,19 @@ Meet at least one of the following conditions.
 #### Codec with existing market relevance 
  1. Digital Media Service Providers (at least 3): NAMES
 
- 2. Digital Media Playback Devices available in the market (at least 5): Windows 10 (Surface Pro 4, Surface book, Surface Studio), Xbox (One, One S), iOS 10 (iPhone >=5, iPad (>=4 g), iPad Pro, iPad Mini) , Safari/OS X (>=Yosemite),  Android (>=4.0), Chromecast
+ 2. Digital Media Playback Devices available in the market (at least 5):
+     
+       1. Windows 10 (Surface Pro 4, Surface book, Surface Studio)
+
+       2. Xbox (One, One S)
+
+       3. iOS 10 (iPhone >=5, iPad (>=4 g), iPad Pro, iPad Mini)
+
+       4. Safari/OS X (>=Yosemite) 
+
+       5. Android (>=4.0)
+
+       6. Chromecast
 
 #### Codec with WAVE membership support
  1. Device manufacturers which are WAVE members (at least 2): Microsoft
