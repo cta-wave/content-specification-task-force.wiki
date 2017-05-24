@@ -139,13 +139,16 @@ Note: To meet the WAVE Media Profile ‘normative referenceable’ requirement, 
 ### Test and conformance tools
 Please provide a timeline for test content and conformance tools.
 #### Test Content
-Timeline: 
-08/2017: A complete set of test vectors
+Timeline:
+
+ - 08/2017: A complete set of test vectors
 
 #### Conformance Tools
 Timeline:
-08/2017: Initial conformance software to check CMAF file format level requirements
-10/2017: Complete conformance software to check CMAF FF level and AVC level requirements.
+
+ - 08/2017: Initial conformance software for checking CMAF file format level requirements
+
+ - 10/2017: Complete conformance software for checking CMAF FF level and AVC level requirements
 
 Note 1: To become an approved WAVE Media Profile the test and conformance tools for content verification as well as test vectors for device verification must be available to WAVE.
  
