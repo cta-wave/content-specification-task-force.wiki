@@ -9,7 +9,7 @@
 
 
 ***
-# Media Profile: NAME
+Media Profile: NAME (Please add this in the page's title)
 ## For a Provisional media profile:
 ### Name/company of designated proponent
 NAME(EMAIL)/COMPANY
