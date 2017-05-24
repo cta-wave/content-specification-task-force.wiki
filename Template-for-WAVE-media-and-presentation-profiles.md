@@ -9,7 +9,7 @@
 
 
 ***
-Media Profile: NAME (Please add this in the page's title)
+# Media Profile (Please add the name of profile "Media Profile: NAME" to the page's title)
 ## For a Provisional media profile:
 ### Name/company of designated proponent
 NAME(EMAIL)/COMPANY
@@ -71,7 +71,7 @@ Note 2: Media Profiles included in this specification for which no test and conf
 3. Any reported incompatibilities with W3C MSE? (Y/N):
 
 ***
-# Presentation Profile: NAME
+# Presentation Profile (Please add the name of profile "Presentation Profile: NAME" to the page's title)
 # Name/company of designated proponent
 NAME(EMAIL)/COMPANY
 
