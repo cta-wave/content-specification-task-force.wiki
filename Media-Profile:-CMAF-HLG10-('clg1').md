@@ -31,7 +31,15 @@ Meet at least one of the following conditions.
 
 #### Codec with WAVE membership support
 
-N/A - codec is already in the market today.
+1. Device manufacturers which are WAVE members (at least 2): NAMES
+
+2. Content providers which are WAVE members (at least 2): NAMES
+
+3. Other Wave members (at least total of 6 including the above members): NAMES
+
+Note: A WAVE member company self-declares at the time of voting whether they wish to be considered a device manufacturer, a content provider or other.
+
+
 
 ### Open standards
 List the standard for the media profile:  ISO/IEC 23000-19 Common Media Application Format
