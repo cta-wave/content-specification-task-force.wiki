@@ -9,13 +9,13 @@ Meet at least one of the following conditions.
 #### Codec with existing market relevance 
  1. Digital Media Service Providers (at least 3):
 
-       1. YouTube
+       1. Sky Perfect Japan
 
        2. NHK
 
        3. TravelXP
 
-          plus many additional trial services including from the BBC.
+          plus many additional trial services including from the BBC and various services using HEVC or HLG but not both, e.g. YouTube.
 
  2. Digital Media Playback Devices available in the market (at least 5):
      
