@@ -1,5 +1,5 @@
 ***
-# VP9 Media Profile
+# Media Profile: VP9
 
 ### Name/company of designated proponent
 GOOGLE (Jai Krishnan jaikk@google.com)
