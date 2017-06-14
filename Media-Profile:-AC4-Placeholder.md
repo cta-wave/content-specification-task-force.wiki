@@ -17,8 +17,6 @@ Note: A WAVE member company self-declares at the time of voting whether they wis
 
 ### Open standards
 List the standard for the media profile:  
-ETSI TS 103 190 - "Digital Audio Compression (AC-4) Standard"
-http://www.etsi.org/deliver/etsi_ts/103100_103199/103190/01.01.01_60/ts_103190v010101p.pdf
 ETSI TS 103 190-2 "Digital Audio Compression (AC-4) Standard - Part 2: Immersive and personalized audio"
 http://www.etsi.org/deliver/etsi_ts/103100_103199/10319002/01.01.01_60/ts_10319002v010101p.pdf
 ISO-BMFF encapsulation specification is under development.
