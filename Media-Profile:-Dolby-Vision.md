@@ -23,9 +23,10 @@ Meet at least one of the following conditions.
 List the standard for the media profile:  
 * Specification for WAVE/ISO-BMFF encapsulation is TBD.
 * SMPTE ST 2094-10:2016, “Dynamic Metadata for Color Volume Transform – Application #1”
-* ETSI DGS/CCM-001 GS CCM 001 “Compound Content Management”
+* ETSI GS CCM 001 “Compound Content Management”
 * SMPTE ST 2084:2014: “High Dynamic Range Electro-Optical Transfer Function of Mastering Reference Displays”
 * Recommendation ITU-R BT.2100: “Image parameter values for high dynamic range television for use in production and international programme exchange”
+* ATSC Candidate Standard: A/341 Amendment – 2094-10
 
 Note:  To meet the WAVE Media Profile ‘open standard’ requirement, the media profile in question must have been developed following an open specification process which supports independent implementations, or is in the process of being published under such a process. 
 
@@ -33,7 +34,7 @@ Note:  To meet the WAVE Media Profile ‘open standard’ requirement, the media
 List the normative reference of the media profile: 
 * Specification for WAVE/ISO-BMFF encapsulation is TBD.
 * SMPTE ST 2094-10:2016, “Dynamic Metadata for Color Volume Transform – Application #1”
-* ETSI DGS/CCM-001 GS CCM 001 “Compound Content Management”
+* ETSI GS CCM 001 “Compound Content Management”
 * SMPTE ST 2084:2014: “High Dynamic Range Electro-Optical Transfer Function of Mastering Reference Displays”
 * Recommendation ITU-R BT.2100: “Image parameter values for high dynamic range television for use in production and international programme exchange”
 
