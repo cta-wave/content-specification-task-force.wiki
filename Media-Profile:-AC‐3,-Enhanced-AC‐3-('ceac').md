@@ -35,10 +35,10 @@ Note: To meet the WAVE Media Profile ‘normative referenceable’ requirement, 
 ### Test and conformance tools
 Please provide a timeline for test content and conformance tools.
 #### Test Content
-Timeline: Test content for the E-AC-3 format is available within other related OTT organizations, e.g. DASH-IF, HbbTV. The timeline for WAVE test content for the E-AC-3 media profile is TBD.
+Timeline: Test content for the E-AC-3 format is available within other related OTT organizations, e.g. DASH-IF, HbbTV. WAVE test content for the E-AC-3 media profile is planned to be available in October 2017.
 
 #### Conformance Tools
-Timeline: Conformance Tools for the E-AC-3 format are available within other related OTT organizations, e.g. DASH-IF, HbbTV. The timeline for WAVE conformance tools for the E-AC-3 media profile is TBD.
+Timeline: Conformance Tools for the E-AC-3 format are available within other related OTT organizations, e.g. DASH-IF, HbbTV. WAVE conformance tools for the E-AC-3 media profile are planned to be available in October 2017.
 
 Note 1: To become an approved WAVE Media Profile the test and conformance tools for content verification as well as test vectors for device verification must be available to WAVE.
  
