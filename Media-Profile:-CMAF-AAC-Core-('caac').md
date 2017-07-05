@@ -8,18 +8,18 @@ Note: The Designated proponent is responsible for providing all deliverables nec
 Meet at least one of the following conditions.
 
 #### Codec with existing market relevance 
-1. Digital Media Service Providers (at least 3): 
-   1.1. Akamai  
-   1.2. Google
-   1.3. Apple
+1. Digital Media Service Providers (at least 3):   
+   1.1. Akamai   
+   1.2. Google   
+   1.3. Apple   
    
-2. Digital Media Playback Devices available in the market (at least 5):
-   2.1. Windows 10 (Surface Pro 4, Surface book, Surface Studio)
-   2.2. Xbox (One, One S)
-   2.3. iOS 10 (iPhone >=5, iPad (>=4 g), iPad Pro, iPad Mini)
-   2.4. Safari/OS X (>=Yosemite) 
-   2.5. Android (>=4.0)
-   2.6. Chromecast
+2. Digital Media Playback Devices available in the market (at least 5):   
+   2.1. Windows 10 (Surface Pro 4, Surface book, Surface Studio)   
+   2.2. Xbox (One, One S)   
+   2.3. iOS 10 (iPhone >=5, iPad (>=4 g), iPad Pro, iPad Mini)   
+   2.4. Safari/OS X (>=Yosemite)   
+   2.5. Android (>=4.0)   
+   2.6. Chromecast   
 
 #### Codec with WAVE membership support
 1. Device manufacturers which are WAVE members (at least 2): NAMES
