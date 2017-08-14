@@ -9,8 +9,18 @@ Meet at least one of the following conditions.
 
 #### Codec with existing market relevance 
 1. Digital Media Service Providers (at least 3): NAMES
+   1.1. Akamai
+   1.2. Apple
+   1.3. BBC
+   1.4. Google (To be confirmed)
 
 2. Digital Media Playback Devices available in the market (at least 5): NAMES
+   2.1. Windows 10 (Surface Pro 4, Surface book, Surface Studio)   
+   2.2. Xbox (One, One S)   
+   2.3. iOS 10 (iPhone >=5, iPad (>=4 g), iPad Pro, iPad Mini)   
+   2.4. Safari/OS X (>=Yosemite)   
+   2.5. Android (>=4.0)   
+   2.6. Chromecast
 
 #### Codec with WAVE membership support
 1. Device manufacturers which are WAVE members (at least 2): NAMES
@@ -39,12 +49,12 @@ Please provide a timeline for test content and conformance tools.
 #### Test Content
 Timeline:
 
-Timeline: TBD
+* 08/2017: complete set of test vectors
 
 #### Conformance Tools
 Timeline:
 
-Timeline: TBD
+* 10/2017: verification tool for checking CMAF AAC elementary bitstream constraints
 
 Note 1: To become an approved WAVE Media Profile the test and conformance tools for content verification as well as test vectors for device verification must be available to WAVE.
  
