@@ -8,13 +8,13 @@ Note: The Designated proponent is responsible for providing all deliverables nec
 Meet at least one of the following conditions.
 
 #### Codec with existing market relevance 
-1. Digital Media Service Providers (at least 3): NAMES
+1. Digital Media Service Providers (at least 3):
    1.1. Akamai
    1.2. Apple
    1.3. BBC
    1.4. Google (To be confirmed)
 
-2. Digital Media Playback Devices available in the market (at least 5): NAMES
+2. Digital Media Playback Devices available in the market (at least 5): 
    2.1. Windows 10 (Surface Pro 4, Surface book, Surface Studio)   
    2.2. Xbox (One, One S)   
    2.3. iOS 10 (iPhone >=5, iPad (>=4 g), iPad Pro, iPad Mini)   
