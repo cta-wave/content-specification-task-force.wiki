@@ -29,6 +29,7 @@ Note:  To meet the WAVE Media Profile ‘open standard’ requirement, the media
 ### Normative references
 List the normative reference of the media profile: The stable draft of TS 102 366 that will become v1.4.1 is openly available (as of June 8) at https://docbox.etsi.org/Broadcast/Open/jtc-041v003.pdf
 CMAF encapsulation and profile definition is in Annex J.
+The schedule for publication is given by ETSI here: https://portal.etsi.org/webapp/workProgram/Report_Schedule.asp?WKI_ID=52774
 
 Note: To meet the WAVE Media Profile ‘normative referenceable’ requirement, the organization where the media profile has been or will be published must meet the CTA normative reference policy and be at a level of technical maturity where only editorial changes are possible.
 
