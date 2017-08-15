@@ -9,10 +9,10 @@ Meet at least one of the following conditions.
 
 #### Codec with existing market relevance 
 1. Digital Media Service Providers (at least 3):   
-   1.1. Akamai   
-   1.2. Google    
-   1.3. Apple   
-   1.4. BBC
+   1.1. Akamai (MSOD product)   
+   1.2. Google (YouTube)    
+   1.3. Apple (iTunes)   
+   1.4. BBC (iPlayer)
 
 2. Digital Media Playback Devices available in the market (at least 5):  
    2.1. Windows 10 (Surface Pro 4, Surface book, Surface Studio)   
