@@ -8,25 +8,20 @@ Note: The Designated proponent is responsible for providing all deliverables nec
 Meet at least one of the following conditions.
 #### Codec with existing market relevance 
  1. Digital Media Service Providers (at least 3):
-* * * * Amazon: https://www.amazon.com/4K-UHD-TV-Resource-Guide/b?ie=UTF8&node=10195182011
-* * * * Netflix: https://media.netflix.com/en/company-blog/the-next-generation-of-tv
-* * * * FandangoNow: https://www.fandangonow.com/ultrahd
+* Amazon: https://www.amazon.com/4K-UHD-TV-Resource-Guide/b?ie=UTF8&node=10195182011
+* Netflix: https://media.netflix.com/en/company-blog/the-next-generation-of-tv
+* FandangoNow: https://www.fandangonow.com/ultrahd
 
 
  2. Digital Media Playback Devices available in the market (at least 5): 
 
     i. Qualcomm Snapdragon powered devices from LG, Samsung and Sony
-
-ii.	Sony Playstation
-iii.	Blu-Ray players:
-Oppo:	
-http://www.oppodigital.com/blu-ray-udp-205/ UDP 205
-Philips: 
-http://www.usa.philips.com/c-p/BDP7501_F7/4k-ultra-hd-blu-ray-player/specifications BDP7501/F7
-iv.	TVs: 
-LG, Samsung, Sharp, Sony Vizio
-v.	Set top box:
-Arris:  http://www.arris.com/products/vip5602/ VIP5602 UHD Mediaroom
+    ii. Sony Playstation
+    iii. Blu-Ray players:
+* * Oppo: http://www.oppodigital.com/blu-ray-udp-205/ UDP 205
+* * Philips: http://www.usa.philips.com/c-p/BDP7501_F7/4k-ultra-hd-blu-ray-player/specifications BDP7501/F7
+    iv.	 TVs: LG, Samsung, Sharp, Sony Vizio
+    v.	Set top box: Arris:  http://www.arris.com/products/vip5602/ VIP5602 UHD Mediaroom
     
 
 #### Codec with WAVE membership support
