@@ -18,8 +18,8 @@ Meet at least one of the following conditions.
     i. Qualcomm Snapdragon powered devices from LG, Samsung and Sony
     ii. Sony Playstation
     iii. Blu-Ray players:
-* * Oppo: http://www.oppodigital.com/blu-ray-udp-205/ UDP 205
-* * Philips: http://www.usa.philips.com/c-p/BDP7501_F7/4k-ultra-hd-blu-ray-player/specifications BDP7501/F7
+* Oppo: http://www.oppodigital.com/blu-ray-udp-205/ UDP 205
+* Philips: http://www.usa.philips.com/c-p/BDP7501_F7/4k-ultra-hd-blu-ray-player/specifications BDP7501/F7
     iv.	 TVs: LG, Samsung, Sharp, Sony Vizio
     v.	Set top box: Arris:  http://www.arris.com/products/vip5602/ VIP5602 UHD Mediaroom
     
@@ -29,7 +29,7 @@ Meet at least one of the following conditions.
 
  2. Content providers which are WAVE members (at least 2):NAMES
 
- 3. Other Wave members (at least total of 6 including the above members): NAMES
+ 3. Other Wave members (at least total of 6 including the above members): Qualcomm
 
 Note: A WAVE member company self-declares at the time of voting whether they wish to be considered a device manufacturer, a content provider or other. 
 
