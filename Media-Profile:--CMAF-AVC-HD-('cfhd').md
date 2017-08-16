@@ -27,7 +27,7 @@ Meet at least one of the following conditions.
 
 
 #### Codec with WAVE membership support
- 1. Device manufacturers which are WAVE members (at least 2): Microsoft, Samsung (TBC), Qualcomm (TBC)
+ 1. Device manufacturers which are WAVE members (at least 2): Microsoft, Apple (TBC), Samsung (TBC), Qualcomm (TBC)
 
  2. Content providers which are WAVE members (at least 2): Microsoft, Netflix (TBC), Google (TBC)
 
