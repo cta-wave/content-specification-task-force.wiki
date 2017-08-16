@@ -24,9 +24,9 @@ Meet at least one of the following conditions.
        6. Chromecast
 
 #### Codec with WAVE membership support
- 1. Device manufacturers which are WAVE members (at least 2): Microsoft, Samsung, Qualcomm
+ 1. Device manufacturers which are WAVE members (at least 2): Microsoft, Samsung (TBC), Qualcomm (TBC)
 
- 2. Content providers which are WAVE members (at least 2): Microsoft, Netflix, Google
+ 2. Content providers which are WAVE members (at least 2): Microsoft, Netflix (TBC), Google (TBC)
 
  3. Other Wave members (at least total of 6 including the above members): NAMES
 
