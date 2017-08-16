@@ -52,7 +52,7 @@ Note 2: Media Profiles included in this specification for which no test and conf
 
        When will the complete media profile specification be published by external org? DATE
 
-2. Have you tested the media profiles with W3C MSE? (Y/N): N
+2. Have you tested the media profiles with W3C MSE? (Y/N): Y
 
 3. Any reported incompatibilities with W3C MSE? (Y/N): N
 
