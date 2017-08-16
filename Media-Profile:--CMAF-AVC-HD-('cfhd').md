@@ -7,7 +7,7 @@ Note: The Designated proponent is responsible for providing all deliverables nec
 ### Market relevance
 Meet at least one of the following conditions.
 #### Codec with existing market relevance 
- 1. Digital Media Service Providers (at least 3): Microsoft Movies & TV, Netflix, Google
+ 1. Digital Media Service Providers (at least 3): Microsoft Movies & TV, Netflix, Google Youtube
 
  2. Digital Media Playback Devices available in the market (at least 5):
      
