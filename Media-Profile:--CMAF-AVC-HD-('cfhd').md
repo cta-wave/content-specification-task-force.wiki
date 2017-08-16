@@ -23,6 +23,9 @@ Meet at least one of the following conditions.
 
        6. Chromecast
 
+       7. Samsung Smart TV
+
+
 #### Codec with WAVE membership support
  1. Device manufacturers which are WAVE members (at least 2): Microsoft, Samsung (TBC), Qualcomm (TBC)
 
