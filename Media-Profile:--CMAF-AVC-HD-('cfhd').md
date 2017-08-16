@@ -7,7 +7,7 @@ Note: The Designated proponent is responsible for providing all deliverables nec
 ### Market relevance
 Meet at least one of the following conditions.
 #### Codec with existing market relevance 
- 1. Digital Media Service Providers (at least 3): NAMES
+ 1. Digital Media Service Providers (at least 3): Microsoft Movies & TV, Netflix, Google
 
  2. Digital Media Playback Devices available in the market (at least 5):
      
@@ -24,9 +24,9 @@ Meet at least one of the following conditions.
        6. Chromecast
 
 #### Codec with WAVE membership support
- 1. Device manufacturers which are WAVE members (at least 2): Microsoft
+ 1. Device manufacturers which are WAVE members (at least 2): Microsoft, Samsung, Qualcomm
 
- 2. Content providers which are WAVE members (at least 2):NAMES
+ 2. Content providers which are WAVE members (at least 2): Microsoft, Netflix, Google
 
  3. Other Wave members (at least total of 6 including the above members): NAMES
 
