@@ -17,9 +17,9 @@ Note: A WAVE member company self-declares at the time of voting whether they wis
 
 ### Open standards
 List the standard for the media profile:  
-ETSI TS 103 190-2 "Digital Audio Compression (AC-4) Standard - Part 2: Immersive and personalized audio"
-http://www.etsi.org/deliver/etsi_ts/103100_103199/10319002/01.01.01_60/ts_10319002v010101p.pdf
-ISO-BMFF encapsulation specification is under development.
+The stable draft of ETSI TS 103 190-2 that will be published as v 1.2.1 is openly available at:
+https://docbox.etsi.org/Broadcast/Open/jtc-043-2v002.pdf
+CMAF encapsulation and profile definition is in Annex H. The schedule for publication is given by ETSI here: https://portal.etsi.org/webapp/workProgram/Report_Schedule.asp?WKI_ID=52777
 
 Note:  To meet the WAVE Media Profile ‘open standard’ requirement, the media profile in question must have been developed following an open specification process which supports independent implementations, or is in the process of being published under such a process. 
 
