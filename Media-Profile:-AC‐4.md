@@ -7,7 +7,7 @@ Note: The Designated proponent is responsible for providing all deliverables nec
 ### Market relevance
 Meet at least one of the following conditions.
 #### Codec with WAVE membership support
- 1. Device manufacturers which are WAVE members (at least 2): LGE, Samsung
+ 1. Device manufacturers which are WAVE members (at least 2): LGE, Samsung, Sony
 
  2. Content providers which are WAVE members (at least 2): Comcast, Netflix
 
