@@ -13,7 +13,7 @@ Meet at least one of the following conditions.
 2. Digital Media Playback Devices available in the market (at least 5): NAMES
 
 #### Codec with WAVE membership support
-1. Device manufacturers which are WAVE members (at least 2): NAMES
+1. Device manufacturers which are WAVE members (at least 2): Sony
 
 2. Content providers which are WAVE members (at least 2): NAMES
 
