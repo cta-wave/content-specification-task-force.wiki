@@ -1,4 +1,4 @@
-## For a Provisional media profile: CMAF MPEG-H Audio - Draft
+## For a Provisional media profile: CMAF MPEG-H Audio
 ### Name/company of designated proponent
 Matteo Agnelli / _Fraunhofer IIS_ <matteo.agnelli@iis.fraunhofer.de>
 
@@ -15,7 +15,7 @@ Meet at least one of the following conditions.
 #### Codec with WAVE membership support
 1. Device manufacturers which are WAVE members (at least 2): Sony, Qualcomm Incorporated
 
-2. Content providers which are WAVE members (at least 2): NAMES
+2. Content providers which are WAVE members (at least 2): Apple, BBC
 
 3. Other Wave members (at least total of 6 including the above members): Fraunhofer, castLabs
 
@@ -44,7 +44,7 @@ Content for MPEG-H Audio is available from other OTT relevant organization, e.g.
 #### Conformance Tools
 Timeline:
 
-Timeline for conformance software follows the MPEG CMAF conformance schedule, if such a software is suitable. If changes are needed on top of that software, additional time is needed.
+Timeline for conformance software follows the MPEG CMAF conformance schedule, if such a software is suitable. If changes are needed on top of that software, additional time is required.
 
 Note 1: To become an approved WAVE Media Profile the test and conformance tools for content verification as well as test vectors for device verification must be available to WAVE.
  
