@@ -42,7 +42,11 @@ Please provide a timeline for test content and conformance tools.
 #### Test Content
 Timeline:
 
-Simple test content will be available from BBC soon.  More details to follow.
+BBC intends to make available some simple test content in CMAF IMSC1 Text format using the Blender movie Elephants Dream.  This should be available by October 2017.
+
+Additional test content may come from the MPEG CMAF conformance process.
+
+[W3C IMSC1 tests](https://github.com/w3c/imsc-tests) could also be packaged for detailed testing of IMSC1 features.
 
 #### Conformance Tools
 Timeline:
