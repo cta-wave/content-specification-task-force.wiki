@@ -15,7 +15,7 @@ Meet at least one of the following conditions.
 
 1. Device manufacturers which are WAVE members (at least 2): Microsoft, Apple, TP Vision
 
-2. Content providers which are WAVE members (at least 2): BBC
+2. Content providers which are WAVE members (at least 2): BBC, Comcast
 
 3. Other Wave members (at least total of 6 including the above members): Akamai, Qualcomm
 
