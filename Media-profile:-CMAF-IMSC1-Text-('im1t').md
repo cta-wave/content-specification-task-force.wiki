@@ -61,6 +61,10 @@ Note 2: Media Profiles included in this specification for which no test and conf
 
    1.2. In the case of N, ... N/A
 
-2. Have you tested the media profiles with W3C MSE? (Y/N): N
+2. Have you tested the media profiles with W3C MSE? (Y/N): Y
 
-3. Any reported incompatibilities with W3C MSE? (Y/N): N
+3. Any reported incompatibilities with W3C MSE? (Y/N): See below
+
+Specification wise, MSE supports this media profile: the [MSE spec](https://www.w3.org/TR/media-source/) explicitly allows for the creation of a source buffer providing TextTracks and the media format is packaged in ISO BMFF (as per the CMAF spec) which is included in the [MSE Byte Stream registry](https://www.w3.org/TR/mse-byte-stream-format-registry/).
+
+Desktop browsers today don't have support for SourceBuffers containing ISO BMFF packaged IMSC1.  Current versions of Chrome, Firefox, Safari and Edge will refuse to add a SourceBuffer for `application/mp4;codecs="stpp"`.
