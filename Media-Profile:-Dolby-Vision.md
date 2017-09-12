@@ -43,11 +43,6 @@ List the normative reference of the media profile:
 * Recommendation ITU-R BT.1886: “Reference electro-optical transfer function for flat panel displays used in HDTV studio production”
 * ATSC Candidate Standard: A/341 Amendment – 2094-10 (CS period ends on 31 October 2017)
 
-And the HEVC reference if we want it:
-
-ITU-T Recommendation H.265 (12/2016): " High Efficiency Video Coding"
-
-
 Note: To meet the WAVE Media Profile ‘normative referenceable’ requirement, the organization where the media profile has been or will be published must meet the CTA normative reference policy and be at a level of technical maturity where only editorial changes are possible.
 
 ### Test and conformance tools
