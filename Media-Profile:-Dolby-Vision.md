@@ -18,6 +18,8 @@ Meet at least one of the following conditions.
     4. LG G6 smart phone
     5. TCL Roku Televisions
     6. Google Chromecast
+    7. Apple TV
+
 
 ### Open standards
 List the standard for the media profile:  
