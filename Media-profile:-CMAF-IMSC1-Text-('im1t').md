@@ -42,7 +42,7 @@ Please provide a timeline for test content and conformance tools.
 #### Test Content
 Timeline:
 
-BBC intends to make available some simple test content in CMAF IMSC1 Text format using the Blender movie Elephants Dream.  This should be available by October 2017.
+BBC has made available a [simple DASH test stream containing CMAF IMSC1 Text format captions](http://rdmedia.bbc.co.uk/dash/ondemand/elephants_dream/1/client_manifest-imsc1.mpd) using the Blender movie Elephants Dream.
 
 Additional test content may come from the MPEG CMAF conformance process.
 
