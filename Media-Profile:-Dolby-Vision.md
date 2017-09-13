@@ -57,3 +57,18 @@ Note 1: To become an approved WAVE Media Profile the test and conformance tools 
  
 Note 2: Media Profiles included in this specification for which no test and conformance material is provided are only published as Provisional WAVE Media Profiles and may be removed if no test and conformance material is provided before releasing a new version of this specification. 
 
+## For an Approved media profile:
+### WAVE compatibility
+1. Does the media profile specification include its ISOBMFF encapsulation? (Y/N):
+
+   1.1. If the case of Y, which organization/spec? TBD (ISO/IEC 23000-19 for SEI messages)
+
+   1.2. In the case of N, 
+
+       Do you have a preliminary draft to be included in a WAVE spec? (Y/N):
+
+       When will the complete media profile specification be published by external org? DATE
+
+2. Have you tested the media profiles with W3C MSE? (Y/N): Y
+
+3. Any reported incompatibilities with W3C MSE? (Y/N): N
