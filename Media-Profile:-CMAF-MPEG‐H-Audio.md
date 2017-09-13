@@ -65,3 +65,7 @@ Note 2: Media Profiles included in this specification for which no test and conf
 2. Have you tested the media profiles with W3C MSE? (Y/N): Y
 
 3. Any reported incompatibilities with W3C MSE? (Y/N): N
+
+Note: The CMAF MPEG-H Audio media profiles specifies the merging of multiple streams into a single stream before decoding. The processing is based on the unique packetized format of the MPEG-H Audio stream and standardized in ISO/IEC 23008-3 MPEG-H 3D Audio, section 14.6. Additional information is provided in ETSI TS 101 154.
+ 
+Merging multiple MPEG-H Audio streams into a single stream requires only one MSE buffer. Therefore the media profile fulfils the MSE compatibility requirement.   
