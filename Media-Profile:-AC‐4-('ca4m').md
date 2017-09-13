@@ -24,7 +24,7 @@ CMAF encapsulation and profile definition is in Annex H. The schedule for public
 Note:  To meet the WAVE Media Profile ‘open standard’ requirement, the media profile in question must have been developed following an open specification process which supports independent implementations, or is in the process of being published under such a process. 
 
 ### Normative references
-List the normative reference of the media profile: REFERENCE
+List the normative reference of the media profile: ETSI TS 103 190-2
 
 Note: To meet the WAVE Media Profile ‘normative referenceable’ requirement, the organization where the media profile has been or will be published must meet the CTA normative reference policy and be at a level of technical maturity where only editorial changes are possible.
 
