@@ -2,7 +2,7 @@
 
 ### Name/company of designated proponent
 
-Pierre-Antony Lemieux (MovieLabs)
+Pierre-Anthony Lemieux (MovieLabs)
 
 ### Market relevance
 
