@@ -11,6 +11,7 @@ Meet at least one of the following conditions.
     1. Amazon Video
     2. Netflix
     3. Vudu
+    4. iTunes
  2. Digital Media Playback Devices available in the market (at least 5): 
     1. LG OLED Televisions
     2. Vizio P-Series Televisions
@@ -18,7 +19,7 @@ Meet at least one of the following conditions.
     4. LG G6 smart phone
     5. TCL Roku Televisions
     6. Google Chromecast
-    7. Apple TV
+    7. Apple TV, iPhone 8, iPhone X
 
 
 ### Open standards
