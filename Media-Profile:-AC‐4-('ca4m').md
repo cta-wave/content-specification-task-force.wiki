@@ -54,5 +54,4 @@ Note 2: Media Profiles included in this specification for which no test and conf
 
 2. Have you tested the media profiles with W3C MSE? (Y/N): Y
 
-3. Any reported incompatibilities with W3C MSE? (Y/N): Y
-To match the current constraints of W3C MSE, multi-track scenarios shall not be enabled in the WAVE profile for AC-4.
+3. Any reported incompatibilities with W3C MSE? (Y/N): Y    Multi-track capabilities not compatible with current constraints of W3C MSE.
