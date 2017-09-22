@@ -10,7 +10,7 @@ Pierre-Anthony Lemieux (MovieLabs)
 
 2. Content providers which are WAVE members (at least 2): Comcast, MovieLabs, Disney
 
-3. Other Wave members (at least total of 6 including the above members): TBT Inc.
+3. Other Wave members (at least total of 6 including the above members): castLabs
 
 ### Open standards
 ISO/IEC 23000-19 Common Media Application Format
