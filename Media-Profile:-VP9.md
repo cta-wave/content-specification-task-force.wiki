@@ -21,6 +21,8 @@ Note:  To meet the WAVE Media Profile ‘open standard’ requirement, the media
 ### Normative references
 List the normative reference of the media profile: 
 
+[DASH-IF Documentation in 4.1 Interop Points (Section 11)](http://dashif.org/wp-content/uploads/2017/09/DASH-IF-IOP-v4.1-clean.pdf)
+
 [Codec Bitstream & Decoding Specification](https://storage.googleapis.com/downloads.webmproject.org/docs/vp9/vp9-bitstream-specification-v0.6-20160331-draft.pdf)
 
 [ISO-BMFF Container Spec (CMAF Container Spec is in development)](https://storage.googleapis.com/downloads.webmproject.org/docs/vp9/vp-codec-iso-media-file-format-binding-20160516-draft.pdf)
