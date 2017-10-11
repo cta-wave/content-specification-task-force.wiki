@@ -60,7 +60,7 @@ Note 2: Media Profiles included in this specification for which no test and conf
 
 ## For an Approved media profile:
 ### WAVE compatibility
-1. Does the media profile specification include its ISOBMFF encapsulation? (Y/N):
+1. Does the media profile specification include its ISOBMFF encapsulation? (Y/N): Y
 
    1.1. If the case of Y, which organization/spec? TBD (ISO/IEC 23000-19 for SEI messages)
 
