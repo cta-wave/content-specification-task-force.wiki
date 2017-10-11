@@ -25,7 +25,11 @@ List the normative reference of the media profile:
 
 [Codec Bitstream & Decoding Specification](https://storage.googleapis.com/downloads.webmproject.org/docs/vp9/vp9-bitstream-specification-v0.6-20160331-draft.pdf)
 
-[ISO-BMFF Container Spec (CMAF Container Spec is in development)](https://storage.googleapis.com/downloads.webmproject.org/docs/vp9/vp-codec-iso-media-file-format-binding-20160516-draft.pdf)
+[ISO-BMFF Container Spec](https://storage.googleapis.com/downloads.webmproject.org/docs/vp9/vp-codec-iso-media-file-format-binding-20160516-draft.pdf)
+
+[Proposed CMAF binding](https://drive.google.com/open?id=0B6kG36xHUPrcZURvbDh0bFp4M0E)
+
+
 
 Note: To meet the WAVE Media Profile ‘normative referenceable’ requirement, the organization where the media profile has been or will be published must meet the CTA normative reference policy and be at a level of technical maturity where only editorial changes are possible.
 
