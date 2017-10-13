@@ -1,4 +1,4 @@
-**_Video for CMFHD Presentation Profile_**
+**_"Video for CMFHD Presentation Profile"_**
 
 ### Name/company of designated proponent
 John Simmons (johnsim@microsoft.com)/Microsoft
