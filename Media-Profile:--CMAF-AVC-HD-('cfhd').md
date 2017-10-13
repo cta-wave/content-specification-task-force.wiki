@@ -1,6 +1,5 @@
 _Video for CMFHD Presentation Profile_
 
-__## For a Provisional media profile:
 ### Name/company of designated proponent
 John Simmons (johnsim@microsoft.com)/Microsoft
 
