@@ -1,6 +1,6 @@
 ## For a Provisional media profile:
 ### Name/company of designated proponent
-Iraj Sodagar (irajs@microsoft.com)/Microsoft
+John Simmons (johnsim@microsoft.com)/Microsoft
 
 Note: The Designated proponent is responsible for providing all deliverables necessary to meet the WAVE Media Profile requirements.
 
