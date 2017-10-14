@@ -1,4 +1,4 @@
-# Media Profile: DTS-HD
+# DTS-HD Audio Media Profile
 
 ## For a Provisional media profile:
 ### Name/company of designated proponent
