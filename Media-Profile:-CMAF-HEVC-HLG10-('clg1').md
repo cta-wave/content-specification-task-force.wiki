@@ -1,3 +1,5 @@
+**_"Video using the HLG10 Media Profile defined in CMAF, defined as HEVC Main Tier, Main10 profile, 10-bit, up to level 5.1, with BT.2100 HLG transfer characteristics and backwards compatible with BT.2020 colorimetry."_**
+
 ## For a Provisional media profile:
 ### Name/company of designated proponent
 Chris Poole/BBC
