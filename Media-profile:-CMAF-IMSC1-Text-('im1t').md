@@ -1,3 +1,5 @@
+**_"Captions/subtitles using the TTML IMSC1 Text profile defined in CMAF."_**
+
 ## For a Provisional media profile:
 ### Name/company of designated proponent
 Chris Poole/BBC
