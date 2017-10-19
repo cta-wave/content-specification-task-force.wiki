@@ -1,4 +1,4 @@
-**_"Audio profile using the AAC Core Media Profile defined in CMAF supporting mono and stereo channel configurations."_**
+**_"Audio profile using the AAC Core Media Profile defined in CMAF supporting mono and stereo channel configurations. Allows the usage of the AAC-LC, HE-AAC and HE-AACv2 profiles defined for MPEG-4 AAC."_**
 
 ## For a Provisional media profile: CMAF AAC Core ('caac')
 ### Name/company of designated proponent
