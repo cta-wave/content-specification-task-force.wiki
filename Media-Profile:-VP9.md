@@ -27,7 +27,7 @@ List the normative reference of the media profile:
 
 [ISO-BMFF Container Spec](https://storage.googleapis.com/downloads.webmproject.org/docs/vp9/vp-codec-iso-media-file-format-binding-20160516-draft.pdf)
 
-[Proposed CMAF binding](https://drive.google.com/open?id=0B6kG36xHUPrcZURvbDh0bFp4M0E)
+[Proposed CMAF binding](https://storage.googleapis.com/downloads.webmproject.org/docs/vp9/vp-codec-cmaf-media-file-format-binding-20171010-draft.pdf)
 
 
 
