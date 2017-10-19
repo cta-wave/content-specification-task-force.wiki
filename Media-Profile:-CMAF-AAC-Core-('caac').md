@@ -1,3 +1,5 @@
+**_"Audio profile using the AAC Core Media Profile defined in CMAF supporting mono and stereo channel configurations."_**
+
 ## For a Provisional media profile: CMAF AAC Core ('caac')
 ### Name/company of designated proponent
 Matteo Agnelli / _Fraunhofer IIS_ <matteo.agnelli@iis.fraunhofer.de>
