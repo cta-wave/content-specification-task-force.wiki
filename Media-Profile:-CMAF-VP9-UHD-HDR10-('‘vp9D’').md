@@ -1,5 +1,6 @@
 ***
-# Media Profile: VP9
+# Media Profile: CMAF VP9 UHD HDR10 ('‘vp9D’')
+This profile applies to UHD (4K) Profile 2 (HDR 4:2:0) VP9 content as specified in the CMAF format binding. 
 
 ### Name/company of designated proponent
 GOOGLE (Jai Krishnan jaikk@google.com)
