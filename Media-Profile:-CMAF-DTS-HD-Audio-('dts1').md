@@ -1,5 +1,5 @@
 # DTS-HD Audio CMAF Media Profile
-
+### CMAF Media Profile supporting DTS-HD audio including DTS Coherent Acoustics, DTS_-HD_, DTS-HD High Resolution Audio and DTS-HD Master Audio for mono, stereo and multichannel speaker layouts 
 ## For a Provisional media profile:
 ### Name/company of designated proponent
 DTS, Inc. (Xperi Corp.) Phillip Maness (phillip.maness@xperi.com)
