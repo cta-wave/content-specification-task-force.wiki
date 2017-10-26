@@ -1,5 +1,7 @@
 ## Provisional media profile
 
+_Captions/subtitles using the TTML IMSC1 Image profile defined in CMAF_
+
 ### Name/company of designated proponent
 
 Pierre-Anthony Lemieux (MovieLabs)
