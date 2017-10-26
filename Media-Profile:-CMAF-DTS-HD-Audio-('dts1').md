@@ -1,4 +1,4 @@
-# DTS-HD Audio Media Profile
+# DTS-HD Audio CMAF Media Profile
 
 ## For a Provisional media profile:
 ### Name/company of designated proponent
