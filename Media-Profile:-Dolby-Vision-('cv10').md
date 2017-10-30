@@ -1,3 +1,5 @@
+**_"Video for HDR10 with SMPTE 2094-10 Dynamic Metadata"_**
+
 ## For a Provisional media profile:
 ### Name/company of designated proponent
 Brian Link / Dolby Laboratories (brian.link@dolby.com)
