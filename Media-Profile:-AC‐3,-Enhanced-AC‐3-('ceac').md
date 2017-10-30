@@ -1,3 +1,5 @@
+**_"Audio Profile for Enhanced AC-3, including AC-3"_**
+
 ## For a Provisional media profile:
 ### Name/company of designated proponent
 Brian Link / Dolby Laboratories (brian.link@dolby.com)
