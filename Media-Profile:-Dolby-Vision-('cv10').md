@@ -1,4 +1,4 @@
-**_"Video Profile for HDR10 with SMPTE 2094-10 Dynamic Metadata"_**
+**_"Video Profile for SMPTE 2094-10 Dynamic Metadata"_**
 
 ## For a Provisional media profile:
 ### Name/company of designated proponent
