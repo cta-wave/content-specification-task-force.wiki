@@ -1,3 +1,5 @@
+**_"Audio profile that enables seamless AAC bitrate switching using the AAC Adaptive Media Profile as defined in CMAF. Supports mono and stereo channel configurations. Allows the usage of the AAC-LC, HE-AAC and HE-AACv2 profiles defined for MPEG-4 AAC."_**
+
 ## For a Provisional media profile: CMAF AAC Adaptive ('caaa')
 ### Name/company of designated proponent
 Matteo Agnelli / _Fraunhofer IIS_ <matteo.agnelli@iis.fraunhofer.de>
