@@ -1,4 +1,6 @@
-## For a Provisional media profile: CMAF MPEG-H Audio
+**_"Audio profile using the MPEG-H Audio Media Profile as defined in CMAF supporting multi-stream functionalities."_**
+
+## For a Provisional media profile: CMAF MPEG-H Audio multi-stream
 ### Name/company of designated proponent
 Matteo Agnelli / _Fraunhofer IIS_ <matteo.agnelli@iis.fraunhofer.de>
 
@@ -68,4 +70,4 @@ Note 2: Media Profiles included in this specification for which no test and conf
 
 Note: The CMAF MPEG-H Audio media profiles specifies the merging of multiple streams into a single stream before decoding. The processing is based on the unique packetized format of the MPEG-H Audio stream and standardized in ISO/IEC 23008-3 MPEG-H 3D Audio, section 14.6. Additional information is provided in ETSI TS 101 154.
  
-Merging multiple MPEG-H Audio streams into a single stream requires only one MSE buffer. Therefore the media profile fulfils the MSE compatibility requirement.   
+Merging multiple MPEG-H Audio streams into a single stream requires only one MSE buffer. Therefore the media profile fulfils the MSE compatibility requirement.
