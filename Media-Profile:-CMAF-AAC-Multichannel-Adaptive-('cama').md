@@ -1,4 +1,6 @@
-## For a Provisional media profile: CMAF AAC Multichannel Adaptive ('cama') - Draft
+**_"Audio profile that enables seamless AAC bitrate switching using the AAC Multichannel Adaptive Media Profile as defined in CMAF. Supports multichannel configurations up to 7.1. Allows the usage of the AAC-LC and HE-AAC profiles defined for MPEG-4 AAC."_**
+
+## For a Provisional media profile: CMAF AAC Multichannel Adaptive ('cama')
 ### Name/company of designated proponent
 Matteo Agnelli / _Fraunhofer IIS_ <matteo.agnelli@iis.fraunhofer.de>
 
