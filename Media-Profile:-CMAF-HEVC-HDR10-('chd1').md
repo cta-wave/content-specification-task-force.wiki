@@ -1,4 +1,22 @@
 ## For a Provisional media profile:
+
+### Overview of the Media Profile
+The media profile includes the following features:
+* HEVC codec with profile Main10, Main Tier and level to 5.1
+* Permits up to 4K video frames (3840 x 2160) and a frame rate up to 60fps
+* colour_primaries set to 9 (This value is equivalent to the definitions in ITU-R BT.2020 [8]. For details refer to ISO/IEC 23008-2.)
+* transfer_characteristics set to 16 (This value is commonly also known as ITU-R BT.2100 [9] PQ EOTF. For details refer to ISO/IEC 23008-2.)
+* matrix_coefficients set to 9 (This value is commonly also known as ITU-R BT.2020 [8] non-constant luminance. For details refer to ISO/IEC 23008-2.)
+* HDR10 can optionally include dynamic range metadata such as ST-2086 [7], MaxFALL and MaxCLL
+
+Note that this profile is currently undergoing a corrigendum in MPEG. The above reflects the information from the proposed corrigendum.
+
+Also note that the profile is compatible with at least the following definitions:
+- HDR10 in DVB UHD-1 phase 2 as defined in TS 101 154
+- HDR10 in ATSC A/341
+- HEVC HDR in 3GPP TS26.116 (under development)
+- HDR10 profile in DASH-IF IOP v4.1
+
 ### Name/company of designated proponent
 Thomas Stockhammer (tsto@qti.qualcomm.com)/Qualcomm
 
