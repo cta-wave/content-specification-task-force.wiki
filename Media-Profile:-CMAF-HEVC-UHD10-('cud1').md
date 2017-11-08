@@ -1,4 +1,28 @@
 ## For a Provisional media profile:
+
+### Overview of the Media Profile
+The media profile includes the following features:
+* HEVC codec with profile Main10, Main Tier and level to 5.1
+* Permits up to 4K video frames (3840 x 2160) and a frame rate up to 60fps
+* Two options exists
+** the "709" option
+***colour_primaries set to 1 (This value is equivalent to the definitions in ITU-R BT.709. For details refer to ISO/IEC 23008-2.)
+*** transfer_characteristics set to 1 (This value is equivalent to the definitions in ITU-R BT.709. For details refer to ISO/IEC 23008-2.)
+*** matrix_coefficients set to 1 (This value is equivalent to the definitions in ITU-R BT.709. For details refer to ISO/IEC 23008-2.)
+** the "2020" option
+***colour_primaries set to 9 (This value is equivalent to the definitions in ITU-R BT.2020 [8]. For details refer to ISO/IEC 23008-2.)
+*** transfer_characteristics set to 14 (This value is equivalent to the definitions in ITU-R BT.2020 [8]. For details refer to ISO/IEC 23008-2.)
+*** matrix_coefficients set to 9 (This value is commonly also known as ITU-R BT.2020 [8] non-constant luminance. For details refer to ISO/IEC 23008-2.)
+
+Note that this profile is currently undergoing a corrigendum in MPEG. The above reflects the information from the proposed corrigendum.
+
+Also note that the profile is compatible with at least the following definitions:
+- UHD10 in DVB UHD-1 phase 1 as defined in TS 101 154
+- UHD10 in ATSC A/341
+- UHD HEVC in 3GPP TS26.116 
+- UHD 4K profile in DASH-IF IOP v4.1
+
+
 ### Name/company of designated proponent
 Thomas Stockhammer (tsto@qti.qualcomm.com)/Qualcomm
 
@@ -14,7 +38,6 @@ Meet at least one of the following conditions.
 
 
  2. Digital Media Playback Devices available in the market (at least 5): 
-
     i. Qualcomm Snapdragon powered devices from LG, Samsung and Sony
     ii. Sony Playstation
     iii. Blu-Ray players:
