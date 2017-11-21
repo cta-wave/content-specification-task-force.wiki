@@ -1,4 +1,4 @@
-**_"Video Profile for SMPTE 2094-10 Dynamic Metadata"_**
+**_"Video Profile for Dolby Vision Dynamic Metadata"_**
 
 ## For a Provisional media profile:
 ### Name/company of designated proponent
@@ -28,6 +28,7 @@ Meet at least one of the following conditions.
 List the standard for the media profile:  
 * Specification for WAVE/ISO-BMFF encapsulation is TBD.
 * SMPTE ST 2094-10:2016, “Dynamic Metadata for Color Volume Transform – Application #1”
+* DASH-IF Interoperability Points v4.1
 * ETSI GS CCM 001 “Compound Content Management”
 * SMPTE ST 2084:2014: “High Dynamic Range Electro-Optical Transfer Function of Mastering Reference Displays”
 * Recommendation ITU-R BT.2100: “Image parameter values for high dynamic range television for use in production and international programme exchange”
@@ -35,18 +36,19 @@ List the standard for the media profile:
 
 Note:  To meet the WAVE Media Profile ‘open standard’ requirement, the media profile in question must have been developed following an open specification process which supports independent implementations, or is in the process of being published under such a process. 
 
-_Note for specification of Dolby Vision in WAVE_: The Dolby Vision profile will be specified in the WAVE Content Specification in a manner similar to the specification in CMAF of Subtitle CMAF Media profiles (Reference CMAF Annex A.4, see Table A.3 ‘CEA' and NOTE).  Content that contains 2094-10 metadata shall include the compatibility file brand (‘cdv1’) in addition to the file brand of the underlying WAVE video profile (for example, HDR10 ‘chd1’).  This will identify the content as including the 2094-10 dynamic metadata in the SEI messages.  For clarity, a table will be included that identifies the possible combinations of DOlby Vision and the underlying layer, and currently the table will include a single row, as only currently permissible underlying WAVE video profile is HDR10 (‘chd1’).
+_Note for specification of Dolby Vision in WAVE_: The Dolby Vision profile will be specified in the WAVE Content Specification in a manner similar to the specification in CMAF of Subtitle CMAF Media profiles (Reference CMAF Annex A.4, see Table A.3 ‘CEA' and NOTE).  Content that contains Dolby Vision metadata shall include the compatibility file brand (‘cdv1’) in addition to the file brand of the underlying WAVE video profile (for example, HDR10 ‘chd1’).  This will identify the content as including the Dolby Vision dynamic metadata in the SEI messages.  For clarity, a table will be included that identifies the possible combinations of Dolby Vision and the underlying layer, and currently the table will include a single row, as only currently permissible underlying WAVE video profile is HDR10 (‘chd1’).
 
 ### Normative references
 List the normative reference of the media profile: 
 * SMPTE ST 2086:2014, “Mastering Display Color Volume Metadata Supporting High Luminance And Wide Color Gamut Images”
 * SMPTE ST 2094-1:2016, “Dynamic Metadata for Color Volume Transform – Core Components”
 * SMPTE ST 2094-10:2016, “Dynamic Metadata for Color Volume Transform – Application #1”
+* DASH-IF Interoperability Points v4.1
 * ETSI GS CCM 001 “Compound Content Management”
 * SMPTE ST 2084:2014: “High Dynamic Range Electro-Optical Transfer Function of Mastering Reference Displays”
 * Recommendation ITU-R BT.2100: “Image parameter values for high dynamic range television for use in production and international programme exchange”
 * Recommendation ITU-R BT.1886: “Reference electro-optical transfer function for flat panel displays used in HDTV studio production”
-* ATSC Candidate Standard: A/341 Amendment – 2094-10 (CS period ends on 31 October 2017)
+* ATSC Candidate Standard: A/341 Amendment – 2094-10 (currently Proposed Standard, approx Final 12/31/2017)
 
 Note: To meet the WAVE Media Profile ‘normative referenceable’ requirement, the organization where the media profile has been or will be published must meet the CTA normative reference policy and be at a level of technical maturity where only editorial changes are possible.
 
