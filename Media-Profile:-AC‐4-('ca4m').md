@@ -20,7 +20,7 @@ Note: A WAVE member company self-declares at the time of voting whether they wis
 ### Open standards
 List the standard for the media profile:  
 The stable draft of ETSI TS 103 190-2 that will be published as v 1.2.1 is openly available at:
-https://docbox.etsi.org/Broadcast/Open/ts_10319002v010201_final_draft_for_approval.pdf
+https://docbox.etsi.org/Broadcast/Open/ts_10319002v010201_final%20draft_for_approval.pdf
 CMAF encapsulation and profile definition is in Annex H. The schedule for publication is given by ETSI here: https://portal.etsi.org/webapp/workProgram/Report_Schedule.asp?WKI_ID=52777
 
 Note:  To meet the WAVE Media Profile ‘open standard’ requirement, the media profile in question must have been developed following an open specification process which supports independent implementations, or is in the process of being published under such a process. 
