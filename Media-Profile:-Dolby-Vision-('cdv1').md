@@ -36,7 +36,7 @@ List the standard for the media profile:
 
 Note:  To meet the WAVE Media Profile ‘open standard’ requirement, the media profile in question must have been developed following an open specification process which supports independent implementations, or is in the process of being published under such a process. 
 
-_Note for specification of Dolby Vision in WAVE: The Dolby Vision profile will be specified in the WAVE Content Specification in a manner similar to the specification in CMAF of Subtitle CMAF Media profiles (Reference CMAF Annex A.4, see Table A.3 ‘CEA' and NOTE)_:  
+_Note for specification of Dolby Vision in WAVE: The Dolby Vision profile will be specified in the WAVE Content Specification in a manner similar to the specification in CMAF of Subtitle CMAF Media profiles (Reference CMAF Annex A.4, see Table A.3 ‘CEA' and NOTE).  When MPEG updates specifications to formally describe this form of dual-brand implementation, the Dolby Vision portion of the content spec will be updated to reference the updated MPEG specification.
 
 _Binding Language (to be inserted into the WAVE Content Specification):_ 
 > Content that contains Dolby Vision metadata shall include the compatibility file brand (‘cdv1’) in addition to the file brand of the underlying WAVE video profile (for example, HDR10 ‘chd1’).  This identifies the content as including the Dolby Vision dynamic metadata in the SEI messages. The underlying media profile is unchanged, and all requirements continue to apply on the underlying video profile. Table XX identifies the possible combinations of Dolby Vision and the underlying layer. Currently the table includes a single row, as only currently supported underlying WAVE video profile is HDR10 (‘chd1’).
