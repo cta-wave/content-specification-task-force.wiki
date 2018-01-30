@@ -43,17 +43,18 @@ _Binding Language (to be inserted into the WAVE Content Specification):_
 
 > All requirements on the underlying video stream remain in place (see Sections TBD), including requirements for conformance with BT.2020 and BT.2084.  
 
-> The video streams shall include SEI messages as specified in Recommendation ITU-T T.35[IT35] SEI message and contains the message DM_data() (named display management SEI Message), as defined in DASH-IF Interoperability Points v4.1 Annex E “Display Management Message”.
+> The video streams shall include SEI messages as specified in Recommendation ITU-T T.35[IT35] SEI message and contains the message DM_data() (named display management SEI Message), as defined in ATSC A/341, Amendment 3.
 
 >Note: The underlying media profile is unchanged, and all requirements continue to apply on the underlying video profile, as described in the CMAF specification. Table XX identifies the possible combinations of Dolby Vision and the underlying layer. Currently the table includes a single row, as only currently supported underlying WAVE video profile is HDR10 (‘chd1’).
 
 Table 1 - Dolby Vision CMAF Supplemental Data
-| Supplemental | Format  |        Notes       | Target CMAF | File   |
-| Data         |         |                    | Tracks      | Brand  |
-|--------------|---------|--------------------|-------------|--------|
-| Dolby Vision | DM_data | SMPTE 2094-10      | HDR 10      | 'cdv1' |
-|              |         | metadata contained | 'chd1'      |        |
-|              |         | in SEI messages    |             |        |
+
+```
+Supplemental Data | Format  |               Notes               | Target CMAF Track| File Brand 
+------------------|---------|-----------------------------------|------------------|------------
+Dolby Vision      | DM_data | SMPTE 2094-10/ATSC A/341 metadata |    HDR10/'chd1'  | 'cdv1' 
+                  |         | contained in SEI messages         |                  | 
+```
 
 ### Normative references
 List the normative reference of the media profile: 
