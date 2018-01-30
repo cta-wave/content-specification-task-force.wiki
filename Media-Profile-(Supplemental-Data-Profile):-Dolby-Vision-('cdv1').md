@@ -39,7 +39,7 @@ Note:  To meet the WAVE Media Profile ‘open standard’ requirement, the media
 _Dolby Vision specification in WAVE: The Dolby Vision profile will be specified as a CMAF Supplemental Data per the MPEG CMAF Amendment 2 specification._
 
 _Binding Language (to be inserted into the WAVE Content Specification):_ 
-> Dolby Vision: Content that contains Dolby Vision metadata shall include the compatibility file brand (‘cdv1’) in addition to the file brand of the underlying WAVE video profile (for example, HDR10 ‘chd1’), see [MPEG CMAF AMendment 2] Sections 6.5.5.4 and 6.5.5.6.  This identifies the content as including the Dolby Vision dynamic metadata in the SEI messages, as specified below. 
+> Dolby Vision: Content that contains Dolby Vision metadata shall include the compatibility file brand (‘cdv1’) in addition to the file brand of the underlying WAVE video profile (for example, HDR10 ‘chd1’), see [MPEG CMAF Amendment 2] Sections 6.5.5.4 and 6.5.5.6.  This identifies the content as including the Dolby Vision dynamic metadata in the SEI messages, as specified below. 
 
 > All requirements on the underlying video stream remain in place (see Sections TBD), including requirements for conformance with BT.2020 and BT.2084.  
 
