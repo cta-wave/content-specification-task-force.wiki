@@ -58,6 +58,7 @@ Dolby Vision      | ATSC1_data() | SMPTE 2094-10/ATSC A/341 metadata |    HDR10/
 
 ### Normative references
 List the normative reference of the media profile: 
+* Information technology — Coding of audio-visual objects — Part 19: Common media application format (CMAF) for segmented media, Amendment 2: xHE-AAC and other media profiles
 * SMPTE ST 2094-1:2016, “Dynamic Metadata for Color Volume Transform – Core Components”
 * SMPTE ST 2094-10:2016, “Dynamic Metadata for Color Volume Transform – Application #1”
 * ATSC Standard A/341:2018, “Video – HEVC”
