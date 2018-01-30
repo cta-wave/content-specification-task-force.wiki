@@ -32,7 +32,7 @@ List the standard for the media profile:
 * ETSI GS CCM 001 “Compound Content Management”
 * SMPTE ST 2084:2014: “High Dynamic Range Electro-Optical Transfer Function of Mastering Reference Displays”
 * Recommendation ITU-R BT.2100: “Image parameter values for high dynamic range television for use in production and international programme exchange”
-* ATSC Candidate Standard: A/341 Amendment – 2094-10
+* ATSC Standard A/341:2018, “Video – HEVC”
 
 Note:  To meet the WAVE Media Profile ‘open standard’ requirement, the media profile in question must have been developed following an open specification process which supports independent implementations, or is in the process of being published under such a process. 
 
@@ -43,30 +43,24 @@ _Binding Language (to be inserted into the WAVE Content Specification):_
 
 > All requirements on the underlying video stream remain in place (see Sections TBD), including requirements for conformance with BT.2020 and BT.2084.  
 
-> The video streams shall include SEI messages as specified in Recommendation ITU-T T.35[IT35] SEI message and contains the message DM_data() (named display management SEI Message), as defined in ATSC A/341, Amendment 3.
+> The video streams shall include SEI messages as specified in Recommendation ITU-T T.35[IT35] SEI message and contains the message ATSC1_data(), as defined in ATSC A/341, Amendment 3, Section 6.3.2.2.1, "Encoding and Transport of SMPTE ST 2094-10 Metadata Message".
 
 >Note: The underlying media profile is unchanged, and all requirements continue to apply on the underlying video profile, as described in the CMAF specification. Table XX identifies the possible combinations of Dolby Vision and the underlying layer. Currently the table includes a single row, as only currently supported underlying WAVE video profile is HDR10 (‘chd1’).
 
 Table 1 - Dolby Vision CMAF Supplemental Data
 
 ```
-Supplemental Data | Format  |               Notes               | Target CMAF Track| File Brand 
-------------------|---------|-----------------------------------|------------------|------------
-Dolby Vision      | DM_data | SMPTE 2094-10/ATSC A/341 metadata |    HDR10/'chd1'  | 'cdv1' 
-                  |         | contained in SEI messages         |                  | 
+Supplemental Data |    Format    |               Notes               | Target CMAF Track| File Brand 
+------------------|--------------|-----------------------------------|------------------|------------
+Dolby Vision      | ATSC1_data() | SMPTE 2094-10/ATSC A/341 metadata |    HDR10/'chd1'  | 'cdv1' 
+                  |              | contained in SEI messages         |                  | 
 ```
 
 ### Normative references
 List the normative reference of the media profile: 
-* SMPTE ST 2086:2014, “Mastering Display Color Volume Metadata Supporting High Luminance And Wide Color Gamut Images”
 * SMPTE ST 2094-1:2016, “Dynamic Metadata for Color Volume Transform – Core Components”
 * SMPTE ST 2094-10:2016, “Dynamic Metadata for Color Volume Transform – Application #1”
-* DASH-IF Interoperability Points v4.1
-* ETSI GS CCM 001 “Compound Content Management”
-* SMPTE ST 2084:2014: “High Dynamic Range Electro-Optical Transfer Function of Mastering Reference Displays”
-* Recommendation ITU-R BT.2100: “Image parameter values for high dynamic range television for use in production and international programme exchange”
-* Recommendation ITU-R BT.1886: “Reference electro-optical transfer function for flat panel displays used in HDTV studio production”
-* ATSC Candidate Standard: A/341 Amendment 3 – 2094-10
+* ATSC Standard A/341:2018, “Video – HEVC”
 
 Note: To meet the WAVE Media Profile ‘normative referenceable’ requirement, the organization where the media profile has been or will be published must meet the CTA normative reference policy and be at a level of technical maturity where only editorial changes are possible.
 
