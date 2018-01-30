@@ -66,7 +66,7 @@ List the normative reference of the media profile:
 * SMPTE ST 2084:2014: “High Dynamic Range Electro-Optical Transfer Function of Mastering Reference Displays”
 * Recommendation ITU-R BT.2100: “Image parameter values for high dynamic range television for use in production and international programme exchange”
 * Recommendation ITU-R BT.1886: “Reference electro-optical transfer function for flat panel displays used in HDTV studio production”
-* ATSC Candidate Standard: A/341 Amendment – 2094-10 (currently Proposed Standard, approx Final 12/31/2017)
+* ATSC Candidate Standard: A/341 Amendment 3 – 2094-10
 
 Note: To meet the WAVE Media Profile ‘normative referenceable’ requirement, the organization where the media profile has been or will be published must meet the CTA normative reference policy and be at a level of technical maturity where only editorial changes are possible.
 
