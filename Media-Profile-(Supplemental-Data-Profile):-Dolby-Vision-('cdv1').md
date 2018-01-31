@@ -32,7 +32,7 @@ List the standard for the media profile:
 * ETSI GS CCM 001 “Compound Content Management”
 * SMPTE ST 2084:2014: “High Dynamic Range Electro-Optical Transfer Function of Mastering Reference Displays”
 * Recommendation ITU-R BT.2100: “Image parameter values for high dynamic range television for use in production and international programme exchange”
-* ATSC Standard A/341:2018, “Video – HEVC”
+* ATSC Standard A/341:2018, “Video – HEVC” (https://www.atsc.org/atsc-30-standard/a3412017-video-hevc/)
 
 Note:  To meet the WAVE Media Profile ‘open standard’ requirement, the media profile in question must have been developed following an open specification process which supports independent implementations, or is in the process of being published under such a process. 
 
@@ -61,7 +61,7 @@ List the normative reference of the media profile:
 * MPEG Information technology — Coding of audio-visual objects — Part 19: Common media application format (CMAF) for segmented media, Amendment 2: xHE-AAC and other media profiles
 * SMPTE ST 2094-1:2016, “Dynamic Metadata for Color Volume Transform – Core Components”
 * SMPTE ST 2094-10:2016, “Dynamic Metadata for Color Volume Transform – Application #1”
-* ATSC Standard A/341:2018, “Video – HEVC”
+* ATSC Standard A/341:2018, “Video – HEVC” (https://www.atsc.org/atsc-30-standard/a3412017-video-hevc/)
 
 Note: To meet the WAVE Media Profile ‘normative referenceable’ requirement, the organization where the media profile has been or will be published must meet the CTA normative reference policy and be at a level of technical maturity where only editorial changes are possible.
 
