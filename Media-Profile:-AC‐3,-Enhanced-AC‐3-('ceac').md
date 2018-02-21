@@ -29,9 +29,7 @@ List the standard for the media profile:  ETSI TS 102 366 “DIGITAL AUDIO COMPR
 Note:  To meet the WAVE Media Profile ‘open standard’ requirement, the media profile in question must have been developed following an open specification process which supports independent implementations, or is in the process of being published under such a process. 
 
 ### Normative references
-List the normative reference of the media profile: The stable draft of TS 102 366 that will become v1.4.1 is openly available (as of June 8) at https://docbox.etsi.org/Broadcast/Open/jtc-041v003.pdf
-CMAF encapsulation and profile definition is in Annex J.
-The schedule for publication is given by ETSI here: https://portal.etsi.org/webapp/workProgram/Report_Schedule.asp?WKI_ID=52774
+List the normative reference of the media profile: http://www.etsi.org/deliver/etsi_ts/102300_102399/102366/01.04.01_60/ts_102366v010401p.pdf
 
 Note: To meet the WAVE Media Profile ‘normative referenceable’ requirement, the organization where the media profile has been or will be published must meet the CTA normative reference policy and be at a level of technical maturity where only editorial changes are possible.
 
