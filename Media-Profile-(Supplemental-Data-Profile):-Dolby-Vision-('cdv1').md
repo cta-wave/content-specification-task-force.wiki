@@ -26,7 +26,7 @@ Meet at least one of the following conditions.
 
 ### Open standards
 List the standard for the media profile:  
-* MPEG Information technology — Coding of audio-visual objects — Part 19: Common media application format (CMAF) for segmented media, Amendment 2: xHE-AAC and other media profiles
+* MPEG Information technology — Coding of audio-visual objects — Part 19: Common media application format (CMAF) for segmented media, Amendment 2: xHE-AAC and other media profiles (Informative)
 * SMPTE ST 2094-10:2016, “Dynamic Metadata for Color Volume Transform – Application #1”
 * DASH-IF Interoperability Points v4.1
 * ETSI GS CCM 001 “Compound Content Management”
@@ -58,10 +58,13 @@ Dolby Vision      | ST2094-10_data() | SMPTE 2094-10/ATSC A/341 metadata |    HD
 
 ### Normative references
 List the normative reference of the media profile: 
-* MPEG Information technology — Coding of audio-visual objects — Part 19: Common media application format (CMAF) for segmented media, Amendment 2: xHE-AAC and other media profiles
 * SMPTE ST 2094-1:2016, “Dynamic Metadata for Color Volume Transform – Core Components”
 * SMPTE ST 2094-10:2016, “Dynamic Metadata for Color Volume Transform – Application #1”
 * ATSC Standard A/341:2018, “Video – HEVC” (https://www.atsc.org/atsc-30-standard/a3412017-video-hevc/)
+### Informative references
+List the informative reference of the media profile: 
+* MPEG Information technology — Coding of audio-visual objects — Part 19: Common media application format (CMAF) for segmented media, Amendment 2: xHE-AAC and other media profiles
+
 
 Note: To meet the WAVE Media Profile ‘normative referenceable’ requirement, the organization where the media profile has been or will be published must meet the CTA normative reference policy and be at a level of technical maturity where only editorial changes are possible.
 
