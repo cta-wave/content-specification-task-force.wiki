@@ -50,10 +50,10 @@ _Binding Language (to be inserted into the WAVE Content Specification):_
 Table 1 - Dolby Vision CMAF Supplemental Data
 
 ```
-Supplemental Data |    Format    |               Notes               | Target CMAF Track| File Brand 
-------------------|--------------|-----------------------------------|------------------|------------
-Dolby Vision      | ATSC1_data() | SMPTE 2094-10/ATSC A/341 metadata |    HDR10/'chd1'  | 'cdv1' 
-                  |              | contained in SEI messages         |                  | 
+Supplemental Data |      Format      |               Notes               | Target CMAF Track| File Brand 
+------------------|------------------|-----------------------------------|------------------|------------
+Dolby Vision      | ST2094-10_data() | SMPTE 2094-10/ATSC A/341 metadata |    HDR10/'chd1'  | 'cdv1' 
+                  |                  | contained in SEI messages         |                  | 
 ```
 
 ### Normative references
