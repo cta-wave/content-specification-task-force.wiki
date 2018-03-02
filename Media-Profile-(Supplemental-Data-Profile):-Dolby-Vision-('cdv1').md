@@ -43,7 +43,7 @@ _Binding Language (to be inserted into the WAVE Content Specification):_
 
 > All requirements on the underlying video stream remain in place (see Sections TBD), including requirements for conformance with BT.2020 and BT.2084.  
 
-> The video streams shall include SEI messages as specified in Recommendation ITU-T T.35[IT35] SEI message and contains the message ATSC1_data(), as defined in ATSC A/341, Amendment 3, Section 6.3.2.2.1, "Encoding and Transport of SMPTE ST 2094-10 Metadata Message".
+> The video stream shall contain ST2094-10 metadata message, as specified in ATSC A/341, Amendment 3, Annex E, "Metadata Based on SMPTE ST 2094-10_Data", which shall be included in a "User data registered by a Recommendation ITU-T T.35 [IT35] SEI message" and the constraints defined in ATSC A/341, Amendment 3, Section 6.3.2.2.1, "Encoding and Transport of SMPTE ST 2094-10 Metadata Message" shall apply.
 
 >Note: The underlying media profile is unchanged, and all requirements continue to apply on the underlying video profile, as described in the CMAF specification. Table XX identifies the possible combinations of Dolby Vision and the underlying layer. Currently the table includes a single row, as only currently supported underlying WAVE video profile is HDR10 (‘chd1’).
 
