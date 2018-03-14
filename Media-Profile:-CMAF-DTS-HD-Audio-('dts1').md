@@ -24,14 +24,26 @@ Note: To meet the WAVE Media Profile ‘open standard’ requirement, the media 
 
 ### Normative references
 
-List the normative reference of the media profile: ETSI TS 102 114
+List the normative reference of the media profile: ETSI TS 102 114 v1.5.1, Annex G.
+
 A stable draft of TS 102 114 v1.5.1 can be downloaded by clicking on the following link:
 https://docbox.etsi.org/Broadcast/Open/ts_102114v010501m_stable%20draft.pdf
 
 The tentative schedule for publication in ETSI is as follows: (this section will be updated as necessary)
-*    Approved Work Item to amend TS 102 114 with the CMAF binding specification (AnnexG): November 2017
-*    Completion of final review before publication: January 2018
-*    Publication of revised specificaiton: February 2018
+Details of 'RTS/JTC-DTS-R4' Work Item Schedule 
+Code	Status	Milestone	Action	Action Nb	Target	Achieved	Version
+0	Creation of WI by WG/TB	Creation of WI by WG/TB	 	 	2017-12-04	2017-12-04	 
+0 p	WI proposed to TB	WI proposed to TB	 	 	 	2017-12-04	 
+0 a	TB adoption of WI	TB adoption of WI	 	 	2018-01-02	2018-01-09	 
+1	Start of work	Start of work	 	 	2018-01-03	2018-01-03	 
+4	Stable draft	Stable draft	 	 	2018-01-10	2018-02-21	1.5.0
+5 AA	Start of pre-processing	Start of pre-processing	 	 	2018-03-08	2018-03-07	 
+5 AB	End of pre-processing	End of pre-processing	 	 	2018-03-15	 	 
+6	Final draft for approval	Final draft for approval	 	 	2018-03-15	 	 
+8	TB approval	TB approval	 	 	2018-04-30	 	 
+8 A	Draft receipt by ETSI Secretariat	Draft receipt by ETSI Secretariat	 	 	2018-05-14	 	 
+12	Publication	Publication	PU	 	2018-06-11	 	1.5.1
+
 
 Note: To meet the WAVE Media Profile ‘normative referenceable’ requirement, the organization where the media profile has been or will be published must meet the CTA normative reference policy and be at a level of technical maturity where only editorial changes are possible.
 
