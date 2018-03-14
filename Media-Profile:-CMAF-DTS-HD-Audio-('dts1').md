@@ -25,8 +25,8 @@ Note: To meet the WAVE Media Profile ‘open standard’ requirement, the media 
 ### Normative references
 
 List the normative reference of the media profile: ETSI TS 102 114
-Draft text to an amendment to ETSI TS102 114 (adding Annex G) can be found here : 
-[DTS-HD CMAF Binding](https://standards.cta.tech/apps/org/workgroup/cstf/download.php/21628/cstf-00025-v000-TS%20102%20114%20Annex%20G.pdf) 
+A stable draft of TS 102 114 v1.5.1 can be downloaded by clicking on the following link:
+https://docbox.etsi.org/Broadcast/Open/ts_102114v010501m_stable%20draft.pdf
 
 The tentative schedule for publication in ETSI is as follows: (this section will be updated as necessary)
 *    Approved Work Item to amend TS 102 114 with the CMAF binding specification (AnnexG): November 2017
