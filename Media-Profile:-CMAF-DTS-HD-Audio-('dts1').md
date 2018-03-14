@@ -24,7 +24,7 @@ Note: To meet the WAVE Media Profile ‘open standard’ requirement, the media 
 
 ### Normative references
 
-List the normative reference of the media profile: ETSI TS 102 114 v1.5.1, Annex G.
+List the normative reference of the media profile: ETSI TS 102 114 v1.5.1, Annex H.
 
 A stable draft of TS 102 114 v1.5.1 can be downloaded by clicking on the following link:
 https://docbox.etsi.org/Broadcast/Open/ts_102114v010501m_stable%20draft.pdf
@@ -67,7 +67,7 @@ Note 2: Media Profiles included in this specification for which no test and conf
 
 Does the media profile specification include its ISOBMFF encapsulation? (Y/N):Y
 
-If the case of Y, which organization/spec? ETSI TS 102 114 Annex E
+If the case of Y, which organization/spec? ETSI TS 102 114 v1.5.1 Annex E
 
 Have you tested the media profiles with W3C MSE? (Y/N): Y
 
