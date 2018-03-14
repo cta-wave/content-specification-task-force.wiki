@@ -69,6 +69,6 @@ Does the media profile specification include its ISOBMFF encapsulation? (Y/N):Y
 
 If the case of Y, which organization/spec? ETSI TS 102 114 Annex E
 
-Have you tested the media profiles with W3C MSE? (Y/N): N
+Have you tested the media profiles with W3C MSE? (Y/N): Y
 
 Any reported incompatibilities with W3C MSE? (Y/N): N
