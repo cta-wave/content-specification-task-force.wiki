@@ -27,7 +27,8 @@ Note: To meet the WAVE Media Profile ‘open standard’ requirement, the media 
 List the normative reference of the media profile: ETSI TS 102 114 v1.5.1, Annex H.
 
 A stable draft of TS 102 114 v1.5.1 can be downloaded by clicking on the following link:
-https://docbox.etsi.org/Broadcast/Open/ts_102114v010501m_stable%20draft.pdf
+https://docbox.etsi.org/Broadcast/Open/
+
 
 The tentative schedule for publication in ETSI is as follows: (this section will be updated as necessary)
 
