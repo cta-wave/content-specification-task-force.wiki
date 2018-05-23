@@ -26,23 +26,8 @@ Note: To meet the WAVE Media Profile ‘open standard’ requirement, the media 
 
 List the normative reference of the media profile: ETSI TS 102 114 v1.5.1, Annex H.
 
-A stable draft of TS 102 114 v1.5.1 can be downloaded by clicking on the following link:
+TS 102 114 v1.5.1 can be downloaded by clicking on the following link:
 http://www.etsi.org/deliver/etsi_ts/102100_102199/102114/01.05.01_60/ts_102114v010501p.pdf
-
-
-The tentative schedule for publication in ETSI is as follows: (this section will be updated as necessary)
-
-1. Creation of WI by WG/TB : 2017-12-04
-1. WI proposed to TB : 2017-12-04
-1. TB adiption of WI : 2018-01-09
-1. Start of work : 2018-01-03
-1. Stable draft : 2018-02-21
-1. Start of Preprocessing : 2018-03-07
-1. End of Preprocessing : 2018-03-15
-1. Final draft for approval : 2018-03-15
-1. TB approval : 2018-04-30
-1. Draft receipt by ETSI Secretatiat : 2018-05-14
-1. Publication : 2018-06-11
 
 Note: To meet the WAVE Media Profile ‘normative referenceable’ requirement, the organization where the media profile has been or will be published must meet the CTA normative reference policy and be at a level of technical maturity where only editorial changes are possible.
 
