@@ -3,6 +3,7 @@
 ## For a Provisional media profile: CMAF xHE-AAC Audio
 ### Name/company of designated proponent
 Ingo Hofmann / _Fraunhofer IIS_ <ingo.hofmann@iis.fraunhofer.de>
+
 Iraj Sodagar / _Fraunhofer IIS_ <irajs@live.com>
 
 Note: The Designated proponent is responsible for providing all deliverables necessary to meet the WAVE Media Profile requirements.
@@ -13,13 +14,12 @@ Meet at least one of the following conditions.
 #### Codec with existing market relevance 
 1. Digital Media Service Providers (at least 3): NAMES
 
-2. Digital Media Playback Devices available in the market (at least 5): NAMES,
-Android P (to be released Q3/2018, currently under  third public preview)
+2. Digital Media Playback Devices available in the market (at least 5): Android P (to be released Q3/2018, currently under  third public preview)
 
 #### Codec with WAVE membership support
-1. Device manufacturers which are WAVE members (at least 2): 
+1. Device manufacturers which are WAVE members (at least 2): Apple
 
-2. Content providers which are WAVE members (at least 2):
+2. Content providers which are WAVE members (at least 2): Apple, Netflix
 
 3. Other Wave members (at least total of 6 including the above members): Fraunhofer
 
