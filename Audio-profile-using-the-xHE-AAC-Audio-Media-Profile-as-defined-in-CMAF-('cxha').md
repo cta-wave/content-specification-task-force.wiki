@@ -17,11 +17,11 @@ Meet at least one of the following conditions.
 2. Digital Media Playback Devices available in the market (at least 5): Android P (to be released Q3/2018, currently under  third public preview)
 
 #### Codec with WAVE membership support
-1. Device manufacturers which are WAVE members (at least 2): Apple
+1. Device manufacturers which are WAVE members (at least 2): Apple, (Philips)
 
 2. Content providers which are WAVE members (at least 2): Apple, Netflix
 
-3. Other Wave members (at least total of 6 including the above members): Fraunhofer
+3. Other Wave members (at least total of 6 including the above members): Fraunhofer, Dolby
 
 Note: A WAVE member company self-declares at the time of voting whether they wish to be considered a device manufacturer, a content provider or other.
 
