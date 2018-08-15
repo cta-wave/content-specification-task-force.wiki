@@ -43,7 +43,7 @@ Note: To meet the WAVE Media Profile ‘normative referenceable’ requirement, 
 #### Test Content
 Timeline:
 
-Content for MPEG-H Audio is available from other OTT relevant organization, e.g. DASH-IF. Test content for WAVE can be provided as soon as requested, upon clarifications of some open issues, like for example role of manifests within WAVE.
+Test content for WAVE: Q4/2018
 
 #### Conformance Tools
 Timeline:
