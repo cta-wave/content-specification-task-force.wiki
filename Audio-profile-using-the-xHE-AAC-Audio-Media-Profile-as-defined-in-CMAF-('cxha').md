@@ -14,7 +14,7 @@ Meet at least one of the following conditions.
 #### Codec with existing market relevance 
 1. Digital Media Service Providers (at least 3): NAMES
 
-2. Digital Media Playback Devices available in the market (at least 5): Android P (to be released Q3/2018, currently under  third public preview)
+2. Digital Media Playback Devices available in the market (at least 5): Android 9 Pie, Google Pixel, [Nokia, Vivo, OnePlus, Xiaomi, Sony, Essential, and Oppo, by the year end]  
 
 #### Codec with WAVE membership support
 1. Device manufacturers which are WAVE members (at least 2): Apple, Philips
