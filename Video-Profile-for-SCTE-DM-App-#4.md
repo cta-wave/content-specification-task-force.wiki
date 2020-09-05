@@ -70,18 +70,5 @@ Timeline: Conformance tools are available for HDR10+ through Samsung; Samsung wi
 
 3. Any reported incompatibilities with W3C MSE? (Y/N): N
 
-***
-
-
-# WAVE Member Support
-
- 1. Device manufacturers which are WAVE members (at least 2): Samsung, Comcast
-
- 2. Content providers which are WAVE members (at least 2): Amazon, Google
-
- 3. Other Wave members (at least total of 6 including the above members): Qualcomm, Xperi
-
-Note: A WAVE member company self-declares at the time of voting whether they wish to be considered a device manufacturer, a content provider or other. 
-
 
 
