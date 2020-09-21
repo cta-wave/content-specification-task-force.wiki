@@ -2,7 +2,7 @@
 
 ## For a Provisional media profile:
 ### Name/company of designated proponent
-Bill Mandel / Samsung (bill.mandel@samsung.com)
+Bill Mandel / Samsung (firstname dot lastname at samsung dot com)
 
 Note: The Designated proponent is responsible for providing all deliverables necessary to meet the WAVE Media Profile requirements.
 
@@ -32,7 +32,7 @@ Note:
 ### Open standards
 List the standard for the media profile:  
 * SMPTE 2094-40: Dynamic Metadata for Color Volume Transform — Application #4 (https://ieeexplore.ieee.org/document/9095450)
-* CTA 861: A DTV Profile for Uncompressed High Speed Digital Interfaces
+* CTA 861-H 2020 (in preparation): A DTV Profile for Uncompressed High Speed Digital Interfaces
 * SCTE 215-1 2020: HEVC Video Constraints for Cable Television Part 1 – Coding (https://www.scte.org/download-scteisbe-standards/)
 * SCTE 215-1-1 2020: HEVC Video Constraints for  Cable Television Part 1-1 HDR10 Coding (https://www.scte.org/download-scteisbe-standards/)
 * SCTE 215-1-1 2020b (in process, as DVS/1498): HEVC Video Constraints for  Cable Television Part 1-1 HDR10 Coding
@@ -43,8 +43,6 @@ Note:  To meet the WAVE Media Profile ‘open standard’ requirement, the media
 
 ### Normative references
 List the normative reference of the media profile: 
-* SMPTE 2094-40: Dynamic Metadata for Color Volume Transform — Application #4 (https://ieeexplore.ieee.org/document/9095450)
-* CTA 861: A DTV Profile for Uncompressed High Speed Digital Interfaces
 * SCTE 215-1 2020: HEVC Video Constraints for Cable Television Part 1 – Coding (https://www.scte.org/download-scteisbe-standards/)
 * SCTE 215-1-1 2020b (in process, as DVS/1498): HEVC Video Constraints for  Cable Television Part 1-1 HDR10 Coding
 
