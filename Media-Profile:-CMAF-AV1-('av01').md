@@ -47,7 +47,7 @@ Note 2: Media Profiles included in this specification for which no test and conf
 ## For an Approved media profile:
 ### WAVE compatibility
 1. Does the media profile specification include its ISOBMFF encapsulation? (Y/N): Y
-* AV1 Codec ISO Media File Format Binding, Alliance for Open Media [https://aomediacodec.github.io/av1-isobmff/](https://aomediacodec.github.io/av1-isobmff/).
+   * AV1 Codec ISO Media File Format Binding, Alliance for Open Media [https://aomediacodec.github.io/av1-isobmff/](https://aomediacodec.github.io/av1-isobmff/).
 
 2. Have you tested the media profiles with W3C MSE? (Y/N): Y
 
