@@ -31,13 +31,21 @@ Many chipset and device manufacturers have been closely involved in the technica
 - MediaTek has been in the process of implementing VVC, and it is expected that consumer electronic devices with VVC capabilities will debut soon.
 
 In 2020 ATEME in partnership with SES demonstrated an end-to-end transmission chain of VVC-UHD over satellite using existing delivery infrastructures [4]. In November 2020, The Explorers and Ateme launched a live channel to experiment low-latency VVC delivery over OTT using CMAF [1]. All those experiments were tested over legacy infrastructure, including encoding server, Origin Server, Gateways, etc… Real-time software implementation were used in that context, awaiting first available chipsets expected in 2021.
+
 [1]          Ateme, “ATEME and The Explorers to Launch the First OTT Channel Promoting VVC”, press release, 10 November 2020.
+
 [2]          Fraunhofer HHI VVenC software repository. [Online]. Available: https://github.com/fraunhoferhhi/vvenc.
+
 [3]          Bitmovin, “Bitmovin Enables Innovation with New VVC Codec Feature”, press release, 18 November 2020.
+
 [4]          Ateme, “ATEME Joins Forces with SES to Trial First-Ever Live Over-The-Air UHD Broadcast Using VVC”, 9 June, 2020.
+
 [5]          Elecard, “Elecard Video Analyzers Now Support VVC”, press release, 14 April 2020.
+
 [6]          ViCueSoft, “VQ Analyzer”, website accessed December 2020. [28]           Allegro DVT, 
+
 [7]          “H.266/VVC Elementary Streams”, Allegro DVT website, accessed 11 January 2021.
+
 [8]          Allegro DVT, “Realtek Semiconductor Selects Allegro DVT’s H.266/VVC Compliance Streams”, press release, 29 October 2020.
 
 #### Codec with WAVE membership support
