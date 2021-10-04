@@ -52,11 +52,11 @@ In 2020 ATEME in partnership with SES demonstrated an end-to-end transmission ch
  1. Device manufacturers which are WAVE members (at least 2): NAMES
     - Philips
     - Qualcomm Incorporated
-    - <more to be added>
+    - **more to be added**
 
  2. Content providers which are WAVE members (at least 2):NAMES
     - Comcast
-    - <more to be added>
+    - **more to be added**
 
  3. Other Wave members (at least total of 6 including the above members): NAMES
     - Brightcove
