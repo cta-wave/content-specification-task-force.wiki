@@ -63,6 +63,7 @@ In 2020 ATEME in partnership with SES demonstrated an end-to-end transmission ch
     - Fraunhofer
     - Harmonic
     - Interdigital
+    - Ericsson
     - **more to be added**
 
 Note: A WAVE member company self-declares at the time of voting whether they wish to be considered a device manufacturer, a content provider or other. 
