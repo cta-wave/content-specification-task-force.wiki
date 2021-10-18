@@ -15,6 +15,9 @@ Meet at least one of the following conditions.
 
  2. Digital Media Playback Devices available in the market (at least 5): NAMES
 
+##### Overview
+JVET tracks the deployment status of VVC. The latest information was collected here in [JVET-X0021](https://jvet-experts.org/doc_end_user/current_document.php?id=11159). More details below.
+
 ##### Production and Delivery 
 Despite its recent official release by ISO/ITU-T, some headend providers and equipment manufacturers already announced VVC support in their product lines. 
 - ATEME announced in November 2020 support of VVC in its Titan products family during the launch of a live OTT channel [1]. 
@@ -66,6 +69,7 @@ In 2020 ATEME in partnership with SES demonstrated an end-to-end transmission ch
     - Ericsson
     - Dolby
     - Koninklijke Philips N.V. 
+    - Xperi
     - **more to be added**
 
 Note: A WAVE member company self-declares at the time of voting whether they wish to be considered a device manufacturer, a content provider or other. 
