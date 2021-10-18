@@ -50,7 +50,6 @@ In 2020 ATEME in partnership with SES demonstrated an end-to-end transmission ch
 
 #### Codec with WAVE membership support
  1. Device manufacturers which are WAVE members (at least 2): NAMES
-    - Philips
     - Qualcomm Incorporated
     - **more to be added**
 
@@ -65,6 +64,8 @@ In 2020 ATEME in partnership with SES demonstrated an end-to-end transmission ch
     - Harmonic
     - Interdigital
     - Ericsson
+    - Dolby
+    - Koninklijke Philips N.V. 
     - **more to be added**
 
 Note: A WAVE member company self-declares at the time of voting whether they wish to be considered a device manufacturer, a content provider or other. 
