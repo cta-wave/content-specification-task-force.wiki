@@ -58,7 +58,7 @@ In 2020 ATEME in partnership with SES demonstrated an end-to-end transmission ch
     - **more to be added**
 
  2. Content providers which are WAVE members (at least 2):NAMES
-    - Comcast
+    - Comcast/NBCUniversal
     - Charter
     - **more to be added**
 
