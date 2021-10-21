@@ -54,6 +54,7 @@ In 2020 ATEME in partnership with SES demonstrated an end-to-end transmission ch
 #### Codec with WAVE membership support
  1. Device manufacturers which are WAVE members (at least 2): NAMES
     - Qualcomm Incorporated
+    - [Comcast]
     - **more to be added**
 
  2. Content providers which are WAVE members (at least 2):NAMES
