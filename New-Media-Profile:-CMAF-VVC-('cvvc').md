@@ -32,6 +32,7 @@ Many chipset and device manufacturers have been closely involved in the technica
 - Broadcom has been an active participant contributing implementational feedback during the standardization process as well as a co-editor of the VVC conformance specification.  Their work cross-checking conformance bitstreams with their internally developed decoder demonstrates the industry interest in interoperability as well as decoder silicon to enable VVC set-top box products in the near future.
 - Qualcomm is in the process of implementing VVC, but detailed product roadmaps are not yet available.
 - MediaTek has been in the process of implementing VVC, and it is expected that consumer electronic devices with VVC capabilities will debut soon.
+- LG Electronics is in the process of implementing VVC in various consumer electronics devices, and information regarding implementation in specific devices will be available soon
 
 In 2020 ATEME in partnership with SES demonstrated an end-to-end transmission chain of VVC-UHD over satellite using existing delivery infrastructures [4]. In November 2020, The Explorers and Ateme launched a live channel to experiment low-latency VVC delivery over OTT using CMAF [1]. All those experiments were tested over legacy infrastructure, including encoding server, Origin Server, Gateways, etc… Real-time software implementation were used in that context, awaiting first available chipsets expected in 2021.
 
@@ -53,6 +54,7 @@ In 2020 ATEME in partnership with SES demonstrated an end-to-end transmission ch
 
 #### Codec with WAVE membership support
  1. Device manufacturers which are WAVE members (at least 2): NAMES
+    - LG Electronics
     - Qualcomm Incorporated
     - Comcast
     - **more to be added**
