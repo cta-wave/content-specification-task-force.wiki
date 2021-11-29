@@ -63,7 +63,6 @@ In 2020 ATEME in partnership with SES demonstrated an end-to-end transmission ch
     - Charter
     - Hulu
     - Comcast/NBCUniversal
-    - NHK Science and Technology Research Laboratories (NHK STRL) 
     - **more to be added**
 
  3. Other Wave members (at least total of 6 including the above members): NAMES
@@ -75,6 +74,7 @@ In 2020 ATEME in partnership with SES demonstrated an end-to-end transmission ch
     - Dolby
     - Koninklijke Philips N.V. 
     - Xperi
+    - NHK Science and Technology Research Laboratories (NHK STRL) 
     - **more to be added**
 
 Note: A WAVE member company self-declares at the time of voting whether they wish to be considered a device manufacturer, a content provider or other. 
