@@ -1,7 +1,7 @@
 ## Name/company of designated proponent: 
-TBD (see CSTF [Issue #52](https://github.com/cta-wave/content-specification-task-force/issues/52))
+(See note)
 
-> _Note: The Designated proponent is responsible for providing all deliverables necessary to meet the WAVE Media Profile requirements._
+> _Note: Test content has already been produced for this media profile. In fact, the proposal to add the profile to the content specification was in response to this test content being submitted for testing. For this reason, in CSTF #96 it was agreed that the Content Specification Task Force be the designated proponent for the CMAF AVC HD ('chdf') media profile._
 
 ## Market relevance
 > _Meet at least one of the following conditions._
