@@ -7,9 +7,10 @@ TBD (see CSTF [Issue #52](https://github.com/cta-wave/content-specification-task
 > _Meet at least one of the following conditions._
 
 ### 1) Codec with existing market relevance
-1.1) Digital Media Service Providers (at least 3): TBD (see CSTF [Issue #52](https://github.com/cta-wave/content-specification-task-force/issues/52))
+1.1) **Digital Media Service Providers (at least 3):** 1080p50 is confirmed to be used by DVB-T2 services from the German broadcasters [ARD](https://www.ard-digital.de/technik/hdtv/contentblocks/formate-und-bildaufloesung-), [ZDF](https://www-zdf-de.translate.goog/zdfunternehmen/zdf-verbreitungswege-so-empfangen-sie-das-zdf-und-die-sender-100.html?_x_tr_sl=de&_x_tr_tl=en&_x_tr_hl=en&_x_tr_pto=sc), [RTL](https://www.rtl.de/cms/specials/rtl-hd/empfang.html), ProSieben and many others on the [Freenet](https://www.dvb-t2hd.de/files/Programmbelegung_DVB-T2_HD_2020.pdf) platform.
+Dutch broadcaster NLZiet announced support for 1080p50 [here](https://tweakers-net.translate.goog/nieuws/157210/nlziet-biedt-live-en-replaystreams-aan-op-1080p-met-7-komma-5mbit-s-en-50fps.html?_x_tr_sl=nl&_x_tr_tl=en&_x_tr_hl=en&_x_tr_pto=sc).
 
-1.2) Digital Media Playback Devices available in the market (at least 5): TBD (see CSTF [Issue #52](https://github.com/cta-wave/content-specification-task-force/issues/52))
+1.2) **Digital Media Playback Devices available in the market (at least 5):** TP Vision supports 1080p50 AVC in all of their Philips branded TVs. Samsung supports 1080p50 AVC in their UHD and FHD televisions (see Samsung Developers, [2021 TV Video Specifications](https://developer.samsung.com/smarttv/develop/specifications/media-specifications/2021-tv-video-specifications.html)). 
 
 ### 2) Codec with WAVE membership support
 2.1) Device manufacturers which are WAVE members (at least 2): NOT APPLICABLE
