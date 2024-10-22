@@ -6,7 +6,7 @@ For a Provisional media profile:
 ## Name/company of designated proponent
 Xperi, Inc. Phillip Maness ([phillip.maness@xperi.com](mailto:phillip.maness@xperi.com))
 
-Note: The Designated proponent is responsible for providing all deliverables necessary to meet the WAVE Media Profile requirements.
+>Note: The Designated proponent is responsible for providing all deliverables necessary to meet the WAVE Media Profile requirements.
 
 ## Market relevance
 
@@ -37,15 +37,15 @@ List the normative reference of the media profile: ETSI TS 103 491 v1.2.1, Annex
 
 TS 103 491 v1.2.1 can be downloaded by clicking on the following link: https://www.etsi.org/deliver/etsi_ts/103400_103499/103491/01.02.01_60/ts_103491v010201p.pdf
 
-Note: To meet the WAVE Media Profile ‘normative referenceable’ requirement, the organization where the media profile has been or will be published must meet the CTA normative reference policy and be at a level of technical maturity where only editorial changes are possible.
+>Note: To meet the WAVE Media Profile ‘normative referenceable’ requirement, the organization where the media profile has been or will be published must meet the CTA normative reference policy and be at a level of technical maturity where only editorial changes are possible.
 
 ## Test and conformance tools
 Please provide a timeline for test content and conformance tools.
 
-### ## Test Content
+###Test Content
 Timeline: Test content for DTS-UHD P2 is available
 
-### ## Conformance Tools
+###Conformance Tools
 Timeline: Conformance tools for DTS-UHD are available from Xperi, DASH-IF, HbbTV
 
 > Note 1: To become an approved WAVE Media Profile the test and conformance tools for content verification as well as test vectors for device verification must be available to WAVE.
