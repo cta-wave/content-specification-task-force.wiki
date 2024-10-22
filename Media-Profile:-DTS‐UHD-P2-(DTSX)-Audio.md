@@ -59,5 +59,3 @@ If the case of Y, which organization/spec? ETSI TS 103 491 v1.2.1 Annex B
 Have you tested the media profiles with W3C MSE? (Y/N): Y
 
 Any reported incompatibilities with W3C MSE? (Y/N): N
-
-[ Add a custom footer](https://github.com/cta-wave/content-specification-task-force/wiki/_new?wiki%5Bname%5D=_Footer)
