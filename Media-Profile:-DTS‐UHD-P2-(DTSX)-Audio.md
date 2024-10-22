@@ -53,7 +53,6 @@ Note 1: To become an approved WAVE Media Profile the test and conformance tools 
 
 Note 2: Media Profiles included in this specification for which no test and conformance material is provided are only published as Provisional WAVE Media Profiles and may be removed if no test and conformance material is provided before releasing a new version of this specification.
 
-For an Approved media profile:
 ## WAVE compatibility
 Does the media profile specification include its ISOBMFF encapsulation? (Y/N):Y
 
