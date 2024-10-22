@@ -1,8 +1,6 @@
 # Media Profile: CMAF DTS UHD Audio Profile 2('dts2')
  
-A CMAF Media Profile supporting DTS:X Audio
-
-For a Provisional media profile:
+A CMAF Media Profile supporting DTS:X Audio for a Provisional media profile:
 ## Name/company of designated proponent
 Xperi, Inc. Phillip Maness ([phillip.maness@xperi.com](mailto:phillip.maness@xperi.com))
 
@@ -12,7 +10,7 @@ Xperi, Inc. Phillip Maness ([phillip.maness@xperi.com](mailto:phillip.maness@xpe
 
 ### Codec with existing market relevance
 
-**The DTS-UHD P2 audio format meets the WAVE requirement with existing market relevance. It is marketed under the consumer brand “DTS:X” and is an audio option for content branded as “IMAX Enhanced”.**
+The DTS-UHD P2 audio format meets the WAVE requirement with existing market relevance. It is marketed under the consumer brand “DTS:X” and is an audio option for content branded as “IMAX Enhanced”.
 
 DTS-UHD P2 is supported by at least three Digital Media Service Providers, including:
 * Disney +
