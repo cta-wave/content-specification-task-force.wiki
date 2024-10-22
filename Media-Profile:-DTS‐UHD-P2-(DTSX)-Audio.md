@@ -41,10 +41,10 @@ TS 103 491 v1.2.1 can be downloaded by clicking on the following link: https://w
 ## Test and conformance tools
 Please provide a timeline for test content and conformance tools.
 
-###Test Content
-Timeline: Test content for DTS-UHD P2 is available
+### Test Content
+Timeline: Test content for DTS-UHD P2 is available in the WAVE test content repository. Additional content may be found in the DASH-IF repository.
 
-###Conformance Tools
+### Conformance Tools
 Timeline: Conformance tools for DTS-UHD are available from Xperi, DASH-IF, HbbTV
 
 > Note 1: To become an approved WAVE Media Profile the test and conformance tools for content verification as well as test vectors for device verification must be available to WAVE.
