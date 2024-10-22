@@ -39,18 +39,18 @@ TS 103 491 v1.2.1 can be downloaded by clicking on the following link: https://w
 
 Note: To meet the WAVE Media Profile ‘normative referenceable’ requirement, the organization where the media profile has been or will be published must meet the CTA normative reference policy and be at a level of technical maturity where only editorial changes are possible.
 
-Test and conformance tools
+## Test and conformance tools
 Please provide a timeline for test content and conformance tools.
 
-## Test Content
+### ## Test Content
 Timeline: Test content for DTS-UHD P2 is available
 
-## Conformance Tools
+### ## Conformance Tools
 Timeline: Conformance tools for DTS-UHD are available from Xperi, DASH-IF, HbbTV
 
-Note 1: To become an approved WAVE Media Profile the test and conformance tools for content verification as well as test vectors for device verification must be available to WAVE.
+> Note 1: To become an approved WAVE Media Profile the test and conformance tools for content verification as well as test vectors for device verification must be available to WAVE.
 
-Note 2: Media Profiles included in this specification for which no test and conformance material is provided are only published as Provisional WAVE Media Profiles and may be removed if no test and conformance material is provided before releasing a new version of this specification.
+> Note 2: Media Profiles included in this specification for which no test and conformance material is provided are only published as Provisional WAVE Media Profiles and may be removed if no test and conformance material is provided before releasing a new version of this specification.
 
 ## WAVE compatibility
 Does the media profile specification include its ISOBMFF encapsulation? (Y/N):Y
