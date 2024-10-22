@@ -36,7 +36,7 @@ Note: To meet the WAVE Media Profile ‘open standard’ requirement, the media 
 **Normative references**
 List the normative reference of the media profile: ETSI TS 103 491 v1.2.1, Annex F, clause F.2.1.
 
-TS 103 491 v1.2.1 can be downloaded by clicking on the following link: http://www.etsi.org/deliver/etsi_ts/102400_102499/102491/01.02.01_60/ts_103491v010201p.pdf
+TS 103 491 v1.2.1 can be downloaded by clicking on the following link: https://www.etsi.org/deliver/etsi_ts/103400_103499/103491/01.02.01_60/ts_103491v010201p.pdf
 
 Note: To meet the WAVE Media Profile ‘normative referenceable’ requirement, the organization where the media profile has been or will be published must meet the CTA normative reference policy and be at a level of technical maturity where only editorial changes are possible.
 
