@@ -1,10 +1,9 @@
 # Media Profile: CMAF DTS UHD Audio Profile 2('dts2')
  
-DTS-UHD P2 Audio CMAF Media Profile
 A CMAF Media Profile supporting DTS:X Audio
 
 For a Provisional media profile:
-Name/company of designated proponent
+## Name/company of designated proponent
 Xperi, Inc. Phillip Maness ([phillip.maness@xperi.com](mailto:phillip.maness@xperi.com))
 
 Note: The Designated proponent is responsible for providing all deliverables necessary to meet the WAVE Media Profile requirements.
