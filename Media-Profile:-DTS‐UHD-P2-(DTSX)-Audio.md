@@ -19,7 +19,8 @@ Note: The Designated proponent is responsible for providing all deliverables nec
 * Disney +-
 * Rakuten-
 * Sony Pictures Core (DTS-UHD P2 content coming later this year)
-**DTS-UHD P2 playback is supported by at least 5 Digital Media Playback Devices, including products currently available from the following manufacturers:**
+
+DTS-UHD P2 playback is supported by at least 5 Digital Media Playback Devices, including products currently available from the following manufacturers:
 * Sony televisions
 * Hisense televisions
 * Sharp televisions
