@@ -16,8 +16,8 @@ Note: The Designated proponent is responsible for providing all deliverables nec
 **The DTS-UHD P2 audio format meets the WAVE requirement with existing market relevance. It is marketed under the consumer brand “DTS:X” and is an audio option for content branded as “IMAX Enhanced”.**
 
 DTS-UHD P2 is supported by at least three Digital Media Service Providers, including:
-* Disney +-
-* Rakuten-
+* Disney +
+* Rakuten
 * Sony Pictures Core (DTS-UHD P2 content coming later this year)
 
 DTS-UHD P2 playback is supported by at least 5 Digital Media Playback Devices, including products currently available from the following manufacturers:
