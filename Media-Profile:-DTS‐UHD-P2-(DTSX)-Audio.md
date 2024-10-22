@@ -47,7 +47,7 @@ Please provide a timeline for test content and conformance tools.
 Timeline: Test content for DTS-UHD P2 is available
 
 ## Conformance Tools
-Timeline: Conformance tools for DTS-UHD are available from DTS, DASH-IF, HbbTV
+Timeline: Conformance tools for DTS-UHD are available from Xperi, DASH-IF, HbbTV
 
 Note 1: To become an approved WAVE Media Profile the test and conformance tools for content verification as well as test vectors for device verification must be available to WAVE.
 
