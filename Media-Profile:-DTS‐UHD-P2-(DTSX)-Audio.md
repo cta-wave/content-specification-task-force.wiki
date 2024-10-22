@@ -54,7 +54,7 @@ Timeline: Conformance tools for DTS-UHD are available from Xperi, DASH-IF, HbbTV
 ## WAVE compatibility
 Does the media profile specification include its ISOBMFF encapsulation? (Y/N):Y
 
-If the case of Y, which organization/spec? ETSI TS 102 114 v1.5.1 Annex E
+If the case of Y, which organization/spec? ETSI TS 103 491 v1.2.1 Annex B
 
 Have you tested the media profiles with W3C MSE? (Y/N): Y
 
