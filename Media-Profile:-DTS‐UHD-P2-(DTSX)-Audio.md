@@ -28,7 +28,8 @@ DTS-UHD P2 playback is supported by at least 5 Digital Media Playback Devices, i
 * and many other TV brands.
 
 ## Open standards
-List the standard for the media profile: ETSI TS 103 491 v1.2.1
+### List the standard for the media profile: 
+ETSI TS 103 491 v1.2.1
 
 Note: To meet the WAVE Media Profile ‘open standard’ requirement, the media profile in question must have been developed following an open specification process which supports independent implementations, or is in the process of being published under such a process.
 
