@@ -687,14 +687,14 @@ table.MsoTableGrid
 <!--StartFragment-->
 
 
-Media Profile | Content Options   Status | Test Content   Status | Notes
+Media Profile | Content Options   Status | Test Content   Status | Notes (References are to WAVE Device Playback Capabilities Spec sections)
 -- | -- | -- | --
-AVC | Approved | Approved | 'cfhd' is 11.2,
+AVC | Approved | Approved | 'cfhd' is 11.2
 HEVC | Approved | Submitted | 'chh1' is 11.3, 'cud1' is 11.4,   'chd1' is 11.5, 'clg1' is 11.6
 HEVC - dynamic HDR | None | None |  
 AV1 | None | None |  
 VVC | None | None |  
-AAC | Approved | Submitted | 'caac' is 12.2, 'caaa' is 12.3,
+AAC | Approved | Submitted | 'caac' is 12.2, 'caaa' is 12.3
 'camc' is 12.4 |   |   |  
 E-AC3 | Approved | Submitted | 'ceac' is 12.5
 AC-4 | Approved | Submitted | 'ca4s' is 12.6
